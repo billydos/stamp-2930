@@ -64,10 +64,10 @@ def remove_collapsed(glyph):
     return glyph
 
 
-def expand(ch, d, radius, width):
+def expand(ch, d, radius, width, *, rotate_nine=True):
     path = pathops.Path()
     parse_path(d, path.getPen())
-    if ch == '9':
+    if rotate_nine and ch == '9':
         path = path.transform(-1, 0, 0, -1, 46, 80)
     path = path.transform(8, 0, 0, 8)
     factor = OPTICAL.get(ch, 1)
@@ -76,15 +76,18 @@ def expand(ch, d, radius, width):
     path.convertConicsToQuads(.5)
     path = pathops.simplify(path, clockwise=True)
     left, _, right, _ = path.bounds
-    path = path.transform(1, 0, 0, 1, (width - 1 - left - right) / 2, radius)
+    offset = (width - 1 - left - right) / 2
+    path = path.transform(1, 0, 0, 1, offset, radius)
     pen = TTGlyphPen(None)
     path.draw(pen)
-    return remove_collapsed(pen.glyph())
+    return remove_collapsed(pen.glyph()), offset
 
 
-def draw(style, radius):
-    paths = read_paths()
+def draw(style, radius, *, axes=None, out=OUT):
+    # The SFD supplies all paths in their final orientation, including nine.
+    paths = read_paths() if axes is None else axes.copy()
     font = TTFont(PROJECT / 'Segments' / 'fonts' / f'Stamp2930-{style}.ttf')
+    offsets = {}
     glyf = font['glyf']
     for code, key in font.getBestCmap().items():
         old = glyf[key]
@@ -92,13 +95,15 @@ def draw(style, radius):
             continue
         ch = chr(code)
         width = font['hmtx'][key][0]
-        glyph = expand(ch, paths.pop(ch), radius, width)
+        glyph, offsets[ch] = expand(ch, paths.pop(ch), radius, width, rotate_nine=axes is None)
         glyph.recalcBounds(glyf)
-        assert old.numberOfContours == glyph.numberOfContours, ch
+        if old.numberOfContours != glyph.numberOfContours:
+            raise ValueError(f'{style} U+{code:04X}: unexpected number of contours')
         glyf[key] = glyph
         font['hmtx'][key] = width, glyph.xMin
     assert not paths, list(paths)
-    font.save(OUT / (style + '.ttf'))
+    font.save(out / (style + '.ttf'))
+    return offsets
 
 
 if __name__ == '__main__':

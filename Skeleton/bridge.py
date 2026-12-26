@@ -1,0 +1,97 @@
+"""FontForge side of the Skeleton build. Never save changes to the input."""
+import json
+from pathlib import Path
+import sys
+
+import fontforge
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / 'Bezier' / 'design'))
+from masters import make_master
+
+
+class AxisPen:
+    """Write SVG commands on the original 8-unit grid, y up."""
+
+    def __init__(self):
+        self.commands = []
+
+    def emit(self, op, *points):
+        self.commands.append(op)
+        for x, y in points:
+            self.commands.extend((str((x - 105) / 8), str((y - 47) / 8)))
+        self.last = points[-1]
+
+    def moveTo(self, p):
+        self.emit('M', p)
+
+    def lineTo(self, p):
+        self.emit('L', p)
+
+    def curveTo(self, a, b, p):
+        # Recover exact quadratic segments elevated to cubic in the SFD.
+        u = tuple((3*x-y)/2 for x, y in zip(a, self.last))
+        v = tuple((3*x-y)/2 for x, y in zip(b, p))
+        if max(abs(x-y) for x, y in zip(u, v)) < .00001:
+            self.emit('Q', tuple(round(x, 6) for x in u), p)
+        else:
+            self.emit('C', a, b, p)
+
+    def closePath(self):
+        self.commands.append('Z')
+
+    def endPath(self):
+        if self.commands[-3] == 'M':
+            self.lineTo(self.last)
+
+
+def export(source, output):
+    font = fontforge.open(str(source))
+    try:
+        if not font.strokedfont or font.layers[1].is_quadratic:
+            raise ValueError('Expected a cubic Stroked font')
+        paths = {}
+        links = {}
+        for glyph in font.glyphs():
+            if glyph.unicode < 0:
+                continue
+            count = len(glyph.foreground)
+            if not count and len(glyph.references) == 1:
+                name, matrix, _ = glyph.references[0]
+                if matrix == (1, 0, 0, 1, 0, 0):
+                    links[chr(glyph.unicode)] = chr(font[name].unicode)
+            if glyph.references:
+                glyph.unlinkRef()
+            pen = AxisPen()
+            contours = list(glyph.foreground)
+            # FontForge prepends components. Keep the original stroke order
+            # for rho and sigma so the generated contours start at the same node.
+            if chr(glyph.unicode) in 'ρσ' and count:
+                contours = contours[-count:] + contours[:-count]
+            for contour in contours:
+                contour.draw(pen)
+            if pen.commands:
+                paths[chr(glyph.unicode)] = ' '.join(pen.commands)
+        output.write_text(json.dumps([paths, links]), encoding='utf8')
+    finally:
+        font.close()
+
+
+def generate(directory):
+    for style in ('Light', 'Regular', 'Bold'):
+        make_master(style, directory)
+        stem = 'Stamp2930Bezier-' + style
+        font = fontforge.open(str(directory / (stem + '.sfd')))
+        try:
+            font.generate(str(directory / (stem + '.ttf')), flags=('opentype', 'round'))
+        finally:
+            font.close()
+
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'export':
+        export(Path(sys.argv[2]), Path(sys.argv[3]))
+    elif sys.argv[1] == 'generate':
+        generate(Path(sys.argv[2]))
+    else:
+        raise SystemExit('Run build.py using ordinary Python')

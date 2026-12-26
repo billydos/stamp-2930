@@ -19,7 +19,7 @@ def build(folder):
                 raise ValueError((stem, errors))
             if font.fontname != stem:
                 raise ValueError('Unexpected PostScript name: ' + font.fontname)
-            font.generate(str(target / (stem + '.ttf')), flags=('opentype', 'no-hints', 'round'))
+            font.generate(str(target / (stem + '.ttf')), flags=('opentype', 'round'))
             print('Built', stem)
         finally:
             font.close()

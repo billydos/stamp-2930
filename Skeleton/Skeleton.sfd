@@ -1,0 +1,3549 @@
+SplineFontDB: 3.2
+FontName: Stamp2930-Skeleton
+FullName: Stamp 2930 Skeleton
+FamilyName: Stamp 2930 Skeleton
+Weight: Regular
+UComments: "Centerlines for Stamp 2930 Bezier. Build with Skeleton/build.py. Open paths are intentional."
+Version: 1.200
+StrokeWidth: 94
+ItalicAngle: 0
+UnderlinePosition: -100
+UnderlineWidth: 50
+Ascent: 800
+Descent: 200
+InvalidEm: 0
+LayerCount: 2
+Layer: 0 0 "Back" 1
+Layer: 1 0 "Fore" 0
+StrokedFont: 1
+XUID: [1021 676 1382804525 9020]
+OS2Version: 0
+OS2_WeightWidthSlopeOnly: 0
+OS2_UseTypoMetrics: 1
+CreationTime: 1798293445
+ModificationTime: 1798293445
+OS2TypoAscent: 0
+OS2TypoAOffset: 1
+OS2TypoDescent: 0
+OS2TypoDOffset: 1
+OS2TypoLinegap: 0
+OS2WinAscent: 0
+OS2WinAOffset: 1
+OS2WinDescent: 0
+OS2WinDOffset: 1
+HheadAscent: 0
+HheadAOffset: 1
+HheadDescent: 0
+HheadDOffset: 1
+OS2Vendor: 'PfEd'
+DEI: 91125
+Encoding: UnicodeFull
+UnicodeInterp: none
+NameList: AGL For New Fonts
+DisplaySize: -48
+AntiAlias: 1
+FitToEm: 0
+BeginChars: 1114112 241
+
+StartChar: space
+Encoding: 32 32 0
+Width: 360
+Flags: W
+LayerCount: 2
+EndChar
+
+StartChar: exclam
+Encoding: 33 33 1
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 47 l 1025
+105 239 m 1
+ 105 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: quotedbl
+Encoding: 34 34 2
+Width: 395
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 551 l 1025
+289 687 m 1
+ 289 551 l 1025
+EndSplineSet
+EndChar
+
+StartChar: numbersign
+Encoding: 35 35 3
+Width: 611
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+241 671 m 1
+ 153 63 l 1025
+449 671 m 1
+ 361 63 l 1025
+105 255 m 1
+ 489 255 l 1025
+121 479 m 1
+ 505 479 l 1025
+EndSplineSet
+EndChar
+
+StartChar: dollar
+Encoding: 36 36 4
+Width: 520
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+449 567 m 0
+ 417 615 363.666666667 639 289 639 c 0
+ 182.333333333 639 129 599 129 519 c 0
+ 129 343 449 391 449 215 c 0
+ 449 135 395.666666667 95 289 95 c 0
+ 209 95 153 121.666666667 121 175 c 1024
+289 743 m 1
+ 289 -9 l 1025
+EndSplineSet
+EndChar
+
+StartChar: percent
+Encoding: 37 37 5
+Width: 632
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 545 687 l 1025
+105 579 m 0
+ 105 651 131.666666667 687 185 687 c 0
+ 238.333333333 687 265 651 265 579 c 0
+ 265 507 238.333333333 471 185 471 c 0
+ 131.666666667 471 105 507 105 579 c 0
+385 155 m 0
+ 385 227 411.666666667 263 465 263 c 0
+ 518.333333333 263 545 227 545 155 c 0
+ 545 83 518.333333333 47 465 47 c 0
+ 411.666666667 47 385 83 385 155 c 0
+EndSplineSet
+EndChar
+
+StartChar: ampersand
+Encoding: 38 38 6
+Width: 675
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+569 47 m 1
+ 225 431 l 2
+ 182.333333333 479 161 524.333333333 161 567 c 0
+ 161 647 203.666666667 687 289 687 c 0
+ 369 687 409 647 409 567 c 0
+ 409 423 105 375 105 199 c 0
+ 105 97.6666666667 158.333333333 47 265 47 c 0
+ 385 47 481 175 553 335 c 1024
+EndSplineSet
+EndChar
+
+StartChar: quotesingle
+Encoding: 39 39 7
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 551 l 1025
+EndSplineSet
+EndChar
+
+StartChar: parenleft
+Encoding: 40 40 8
+Width: 362
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+257 727 m 0
+ 57 511 57 143 257 -73 c 1024
+EndSplineSet
+EndChar
+
+StartChar: parenright
+Encoding: 41 41 9
+Width: 362
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 727 m 0
+ 305 511 305 143 105 -73 c 1024
+EndSplineSet
+EndChar
+
+StartChar: asterisk
+Encoding: 42 42 10
+Width: 499
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+265 687 m 1
+ 265 383 l 1025
+121 607 m 1
+ 409 463 l 1025
+121 463 m 1
+ 409 607 l 1025
+EndSplineSet
+EndChar
+
+StartChar: plus
+Encoding: 43 43 11
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 473 367 l 1025
+289 551 m 1
+ 289 183 l 1025
+EndSplineSet
+EndChar
+
+StartChar: comma
+Encoding: 44 44 12
+Width: 275
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+169 71 m 1
+ 105 -65 l 1025
+EndSplineSet
+EndChar
+
+StartChar: hyphen
+Encoding: 45 45 13
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 409 367 l 1025
+EndSplineSet
+EndChar
+
+StartChar: period
+Encoding: 46 46 14
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: slash
+Encoding: 47 47 15
+Width: 547
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 7 m 1
+ 441 727 l 1025
+EndSplineSet
+EndChar
+
+StartChar: zero
+Encoding: 48 48 16
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 231 m 2
+ 105 503 l 2
+ 105 623 169 687 289 687 c 0
+ 409 687 473 623 473 503 c 2
+ 473 231 l 2
+ 473 111 409 47 289 47 c 0
+ 169 47 105 111 105 231 c 2
+EndSplineSet
+EndChar
+
+StartChar: one
+Encoding: 49 49 17
+Width: 363
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 543 m 1
+ 257 687 l 1
+ 257 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: two
+Encoding: 50 50 18
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 543 m 0
+ 121 639 193 687 289 687 c 0
+ 401 687 473 623 473 519 c 0
+ 473 447 441 407 377 351 c 2
+ 185 183 l 2
+ 137 141 105 95 105 47 c 1
+ 473 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: three
+Encoding: 51 51 19
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+113 687 m 1
+ 465 687 l 1
+ 265 431 l 1
+ 289 431 l 2
+ 401 431 473 359 473 239 c 0
+ 473 119 401 47 289 47 c 0
+ 201 47 137 87 105 167 c 1024
+EndSplineSet
+EndChar
+
+StartChar: four
+Encoding: 52 52 20
+Width: 587
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+401 47 m 1
+ 401 687 l 1
+ 105 223 l 1
+ 481 223 l 1025
+EndSplineSet
+EndChar
+
+StartChar: five
+Encoding: 53 53 21
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+457 687 m 1
+ 121 687 l 1
+ 121 383 l 1
+ 169 423 225 439 289 439 c 0
+ 409 439 473 367 473 247 c 0
+ 473 119 401 47 289 47 c 0
+ 201 47 137 87 105 167 c 1024
+EndSplineSet
+EndChar
+
+StartChar: six
+Encoding: 54 54 22
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+457 599 m 0
+ 425 655 369 687 289 687 c 0
+ 161 687 105 599 105 447 c 2
+ 105 223 l 1025
+105 223 m 0
+ 105 335 173 399 289 399 c 0
+ 405 399 473 335 473 223 c 0
+ 473 111 405 47 289 47 c 0
+ 173 47 105 111 105 223 c 0
+EndSplineSet
+EndChar
+
+StartChar: seven
+Encoding: 55 55 23
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 473 687 l 1
+ 201 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: eight
+Encoding: 56 56 24
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+289 383 m 0
+ 177 383 121 443 121 535 c 0
+ 121 627 177 687 289 687 c 0
+ 401 687 457 627 457 535 c 0
+ 457 443 401 383 289 383 c 0
+289 383 m 0
+ 409 383 473 319 473 215 c 0
+ 473 111 409 47 289 47 c 0
+ 169 47 105 111 105 215 c 0
+ 105 319 169 383 289 383 c 0
+EndSplineSet
+EndChar
+
+StartChar: nine
+Encoding: 57 57 25
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 22 54 N -1 0 0 -1 578 734 2
+EndChar
+
+StartChar: colon
+Encoding: 58 58 26
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 71 m 1
+ 105 71 l 1025
+105 447 m 1
+ 105 447 l 1025
+EndSplineSet
+EndChar
+
+StartChar: semicolon
+Encoding: 59 59 27
+Width: 275
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+169 439 m 1
+ 169 439 l 1025
+169 95 m 1
+ 105 -41 l 1025
+EndSplineSet
+EndChar
+
+StartChar: less
+Encoding: 60 60 28
+Width: 546
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+441 567 m 1
+ 105 367 l 1
+ 441 167 l 1025
+EndSplineSet
+EndChar
+
+StartChar: equal
+Encoding: 61 61 29
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 455 m 1
+ 473 455 l 1025
+105 279 m 1
+ 473 279 l 1025
+EndSplineSet
+EndChar
+
+StartChar: greater
+Encoding: 62 62 30
+Width: 546
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 567 m 1
+ 441 367 l 1
+ 105 167 l 1025
+EndSplineSet
+EndChar
+
+StartChar: question
+Encoding: 63 63 31
+Width: 547
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 567 m 0
+ 126.333333333 647 182.333333333 687 273 687 c 0
+ 385 687 441 639 441 543 c 0
+ 441 391 265 415 265 279 c 2
+ 265 239 l 1025
+265 47 m 1
+ 265 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: at
+Encoding: 64 64 32
+Width: 784
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+561 63 m 0
+ 297 -65 105 87 105 319 c 0
+ 105 564.333333333 209 687 417 687 c 0
+ 603.666666667 687 697 585.666666667 697 383 c 0
+ 697 255 662.333333333 191 593 191 c 0
+ 545 191 521 217.666666667 521 271 c 2
+ 521 495 l 1025
+297 343 m 0
+ 297 444.333333333 334.333333333 495 409 495 c 0
+ 483.666666667 495 521 444.333333333 521 343 c 0
+ 521 241.666666667 483.666666667 191 409 191 c 0
+ 334.333333333 191 297 241.666666667 297 343 c 0
+EndSplineSet
+EndChar
+
+StartChar: A
+Encoding: 65 65 33
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 154 1040 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: B
+Encoding: 66 66 34
+Width: 587
+Flags: W
+LayerCount: 2
+Fore
+Refer: 156 1042 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: C
+Encoding: 67 67 35
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 171 1057 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: D
+Encoding: 68 68 36
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 265 687 l 2
+ 401 687 473 607 473 471 c 2
+ 473 263 l 2
+ 473 127 401 47 265 47 c 2
+ 105 47 l 1
+EndSplineSet
+EndChar
+
+StartChar: E
+Encoding: 69 69 37
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 159 1045 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: F
+Encoding: 70 70 38
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 473 687 l 1025
+105 375 m 1
+ 401 375 l 1025
+EndSplineSet
+EndChar
+
+StartChar: G
+Encoding: 71 71 39
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+473 551 m 0
+ 449 639 385 687 289 687 c 0
+ 169 687 105 615 105 503 c 2
+ 105 231 l 2
+ 105 119 169 47 289 47 c 0
+ 409 47 473 119 473 231 c 2
+ 473 343 l 1
+ 313 343 l 1025
+EndSplineSet
+EndChar
+
+StartChar: H
+Encoding: 72 72 40
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 167 1053 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: I
+Encoding: 73 73 41
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: J
+Encoding: 74 74 42
+Width: 411
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+129 687 m 1
+ 305 687 l 1
+ 305 223 l 2
+ 305 105.666666667 246.333333333 47 129 47 c 2
+ 105 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: K
+Encoding: 75 75 43
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 164 1050 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: L
+Encoding: 76 76 44
+Width: 571
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1
+ 465 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: M
+Encoding: 77 77 45
+Width: 739
+Flags: W
+LayerCount: 2
+Fore
+Refer: 166 1052 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: N
+Encoding: 78 78 46
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 473 47 l 1
+ 473 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: O
+Encoding: 79 79 47
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 168 1054 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: P
+Encoding: 80 80 48
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 170 1056 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Q
+Encoding: 81 81 49
+Width: 635
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+321 215 m 1
+ 529 39 l 1025
+EndSplineSet
+Refer: 16 48 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: R
+Encoding: 82 82 50
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+305 343 m 1
+ 473 47 l 1025
+EndSplineSet
+Refer: 170 1056 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: S
+Encoding: 83 83 51
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+465 583 m 0
+ 441 647 377 687 289 687 c 0
+ 177 687 105 631 105 535 c 0
+ 105 327 473 423 473 207 c 0
+ 473 111 401 47 289 47 c 0
+ 201 47 137 87 105 159 c 1024
+EndSplineSet
+EndChar
+
+StartChar: T
+Encoding: 84 84 52
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 172 1058 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: U
+Encoding: 85 85 53
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 231 l 2
+ 105 111 169 47 289 47 c 0
+ 409 47 473 111 473 231 c 2
+ 473 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: V
+Encoding: 86 86 54
+Width: 578
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 289 47 l 1
+ 473 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: W
+Encoding: 87 87 55
+Width: 754
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 217 47 l 1
+ 377 503 l 1
+ 537 47 l 1
+ 649 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: X
+Encoding: 88 88 56
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 175 1061 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Y
+Encoding: 89 89 57
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 289 303 l 1
+ 473 687 l 1025
+289 303 m 1
+ 289 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: Z
+Encoding: 90 90 58
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 473 687 l 1
+ 105 47 l 1
+ 473 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: bracketleft
+Encoding: 91 91 59
+Width: 371
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+265 727 m 1
+ 105 727 l 1
+ 105 -73 l 1
+ 265 -73 l 1025
+EndSplineSet
+EndChar
+
+StartChar: backslash
+Encoding: 92 92 60
+Width: 547
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 727 m 1
+ 441 7 l 1025
+EndSplineSet
+EndChar
+
+StartChar: bracketright
+Encoding: 93 93 61
+Width: 371
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 727 m 1
+ 265 727 l 1
+ 265 -73 l 1
+ 105 -73 l 1025
+EndSplineSet
+EndChar
+
+StartChar: asciicircum
+Encoding: 94 94 62
+Width: 530
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 463 m 1
+ 265 687 l 1
+ 425 463 l 1025
+EndSplineSet
+EndChar
+
+StartChar: underscore
+Encoding: 95 95 63
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 -65 m 1
+ 473 -65 l 1025
+EndSplineSet
+EndChar
+
+StartChar: grave
+Encoding: 96 96 64
+Width: 315
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 695 m 1
+ 209 599 l 1025
+EndSplineSet
+EndChar
+
+StartChar: a
+Encoding: 97 97 65
+Width: 578
+Flags: W
+LayerCount: 2
+Fore
+Refer: 186 1072 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: b
+Encoding: 98 98 66
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1025
+EndSplineSet
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: c
+Encoding: 99 99 67
+Width: 514
+Flags: W
+LayerCount: 2
+Fore
+Refer: 203 1089 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: d
+Encoding: 100 100 68
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+417 687 m 1
+ 417 47 l 1025
+EndSplineSet
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: e
+Encoding: 101 101 69
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 271 m 1
+ 417 271 l 1
+ 417 335 l 2
+ 417 439 361 495 261 495 c 0
+ 161 495 105 439 105 335 c 2
+ 105 207 l 2
+ 105 103 161 47 261 47 c 0
+ 333 47 382.333333333 76.3333333333 409 135 c 1024
+EndSplineSet
+EndChar
+
+StartChar: f
+Encoding: 102 102 70
+Width: 435
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+177 47 m 1
+ 177 535 l 2
+ 177 636.333333333 227.666666667 687 329 687 c 1024
+105 495 m 1
+ 305 495 l 1025
+EndSplineSet
+EndChar
+
+StartChar: g
+Encoding: 103 103 71
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+417 495 m 1
+ 417 7 l 2
+ 417 -94.3333333333 366.333333333 -145 265 -145 c 0
+ 211.666666667 -145 171.666666667 -131.666666667 145 -105 c 1024
+EndSplineSet
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: h
+Encoding: 104 104 72
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1025
+105 335 m 0
+ 105 439 161 495 261 495 c 0
+ 361 495 417 439 417 335 c 2
+ 417 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: i
+Encoding: 105 105 73
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 495 l 1025
+105 687 m 1
+ 105 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: j
+Encoding: 106 106 74
+Width: 323
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+217 495 m 1
+ 217 -17 l 2
+ 217 -102.333333333 179.666666667 -145 105 -145 c 1024
+217 687 m 1
+ 217 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: k
+Encoding: 107 107 75
+Width: 522
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1025
+105 191 m 1
+ 401 495 l 1025
+241 330.68 m 1
+ 417 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: l
+Encoding: 108 108 76
+Width: 291
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 151 l 2
+ 105 97.6666666667 131.666666667 63 185 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: m
+Encoding: 109 109 77
+Width: 675
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 495 l 1025
+105 359 m 0
+ 105 449.666666667 143.666666667 495 221 495 c 0
+ 298.333333333 495 337 449.666666667 337 359 c 2
+ 337 47 l 1025
+337 359 m 0
+ 337 449.666666667 375.666666667 495 453 495 c 0
+ 530.333333333 495 569 449.666666667 569 359 c 2
+ 569 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: n
+Encoding: 110 110 78
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 495 l 1025
+105 335 m 0
+ 105 439 161 495 261 495 c 0
+ 361 495 417 439 417 335 c 2
+ 417 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: o
+Encoding: 111 111 79
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: p
+Encoding: 112 112 80
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 -145 m 1
+ 105 495 l 1025
+EndSplineSet
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: q
+Encoding: 113 113 81
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+417 -145 m 1
+ 417 495 l 1025
+EndSplineSet
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: r
+Encoding: 114 114 82
+Width: 419
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 47 l 1025
+105 303 m 0
+ 105 431 174.333333333 495 313 495 c 1024
+EndSplineSet
+EndChar
+
+StartChar: s
+Encoding: 115 115 83
+Width: 506
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+385 407 m 0
+ 363.666666667 465.666666667 321 495 257 495 c 0
+ 169 495 113 455 113 391 c 0
+ 113 247 401 311 401 159 c 0
+ 401 87 345 47 249 47 c 0
+ 179.666666667 47 131.666666667 76.3333333333 105 135 c 1024
+EndSplineSet
+EndChar
+
+StartChar: t
+Encoding: 116 116 84
+Width: 435
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+185 687 m 1
+ 185 191 l 2
+ 185 95 233 47 329 47 c 1024
+105 495 m 1
+ 305 495 l 1025
+EndSplineSet
+EndChar
+
+StartChar: u
+Encoding: 117 117 85
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 207 l 2
+ 105 103 161 47 261 47 c 0
+ 361 47 417 103 417 207 c 2
+ 417 495 l 1025
+417 207 m 1
+ 417 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: v
+Encoding: 118 118 86
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 257 47 l 1
+ 409 495 l 1025
+EndSplineSet
+EndChar
+
+StartChar: w
+Encoding: 119 119 87
+Width: 706
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 209 47 l 1
+ 353 359 l 1
+ 497 47 l 1
+ 601 495 l 1025
+EndSplineSet
+EndChar
+
+StartChar: x
+Encoding: 120 120 88
+Width: 513
+Flags: W
+LayerCount: 2
+Fore
+Refer: 207 1093 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: y
+Encoding: 121 121 89
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+Refer: 205 1091 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: z
+Encoding: 122 122 90
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 409 495 l 1
+ 105 47 l 1
+ 409 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: braceleft
+Encoding: 123 123 91
+Width: 410
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+305 727 m 0
+ 230.333333333 727 193 679 193 583 c 2
+ 193 439 l 2
+ 193 364.333333333 163.666666667 327 105 327 c 1
+ 163.666666667 327 193 289.666666667 193 215 c 2
+ 193 71 l 2
+ 193 -25 230.333333333 -73 305 -73 c 1024
+EndSplineSet
+EndChar
+
+StartChar: bar
+Encoding: 124 124 92
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 -65 m 1
+ 105 735 l 1025
+EndSplineSet
+EndChar
+
+StartChar: braceright
+Encoding: 125 125 93
+Width: 410
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 727 m 0
+ 179.666666667 727 217 679 217 583 c 2
+ 217 439 l 2
+ 217 364.333333333 246.333333333 327 305 327 c 1
+ 246.333333333 327 217 289.666666667 217 215 c 2
+ 217 71 l 2
+ 217 -25 179.666666667 -73 105 -73 c 1024
+EndSplineSet
+EndChar
+
+StartChar: asciitilde
+Encoding: 126 126 94
+Width: 578
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 319 m 0
+ 201 535 377 199 473 415 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni00A0
+Encoding: 160 160 95
+Width: 360
+Flags: W
+LayerCount: 2
+Fore
+Refer: 0 32 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: guillemotleft
+Encoding: 171 171 96
+Width: 545
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+233 439 m 1
+ 105 271 l 1
+ 233 103 l 1025
+441 439 m 1
+ 313 271 l 1
+ 441 103 l 1025
+EndSplineSet
+EndChar
+
+StartChar: degree
+Encoding: 176 176 97
+Width: 427
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 595 m 0
+ 105 656.333333333 141 687 213 687 c 0
+ 285 687 321 656.333333333 321 595 c 0
+ 321 533.666666667 285 503 213 503 c 0
+ 141 503 105 533.666666667 105 595 c 0
+EndSplineSet
+EndChar
+
+StartChar: plusminus
+Encoding: 177 177 98
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 423 m 1
+ 473 423 l 1025
+289 607 m 1
+ 289 239 l 1025
+105 71 m 1
+ 473 71 l 1025
+EndSplineSet
+EndChar
+
+StartChar: mu
+Encoding: 181 181 99
+Width: 594
+Flags: W
+LayerCount: 2
+Fore
+Refer: 139 956 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: periodcentered
+Encoding: 183 183 100
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 105 367 l 1025
+EndSplineSet
+EndChar
+
+StartChar: guillemotright
+Encoding: 187 187 101
+Width: 545
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 439 m 1
+ 233 271 l 1
+ 105 103 l 1025
+313 439 m 1
+ 441 271 l 1
+ 313 103 l 1025
+EndSplineSet
+EndChar
+
+StartChar: multiply
+Encoding: 215 215 102
+Width: 531
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 527 m 1
+ 425 207 l 1025
+105 207 m 1
+ 425 527 l 1025
+EndSplineSet
+EndChar
+
+StartChar: divide
+Encoding: 247 247 103
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 473 367 l 1025
+289 567 m 1
+ 289 567 l 1025
+289 167 m 1
+ 289 167 l 1025
+EndSplineSet
+EndChar
+
+StartChar: Alpha
+Encoding: 913 913 104
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 154 1040 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Beta
+Encoding: 914 914 105
+Width: 587
+Flags: W
+LayerCount: 2
+Fore
+Refer: 156 1042 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Gamma
+Encoding: 915 915 106
+Width: 571
+Flags: W
+LayerCount: 2
+Fore
+Refer: 157 1043 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni0394
+Encoding: 916 916 107
+Width: 803
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 401 687 l 1
+ 697 47 l 1
+ 105 47 l 1
+EndSplineSet
+EndChar
+
+StartChar: Epsilon
+Encoding: 917 917 108
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 159 1045 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Zeta
+Encoding: 918 918 109
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 58 90 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Eta
+Encoding: 919 919 110
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 167 1053 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Theta
+Encoding: 920 920 111
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 473 367 l 1025
+EndSplineSet
+Refer: 16 48 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Iota
+Encoding: 921 921 112
+Width: 211
+Flags: W
+LayerCount: 2
+Fore
+Refer: 41 73 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Kappa
+Encoding: 922 922 113
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 164 1050 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Lambda
+Encoding: 923 923 114
+Width: 803
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 401 687 l 1
+ 697 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: Mu
+Encoding: 924 924 115
+Width: 739
+Flags: W
+LayerCount: 2
+Fore
+Refer: 166 1052 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Nu
+Encoding: 925 925 116
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 46 78 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Xi
+Encoding: 926 926 117
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 631 m 1
+ 105 687 l 1
+ 473 687 l 1
+ 473 631 l 1025
+177 367 m 1
+ 401 367 l 1025
+105 103 m 1
+ 105 47 l 1
+ 473 47 l 1
+ 473 103 l 1025
+EndSplineSet
+EndChar
+
+StartChar: Omicron
+Encoding: 927 927 118
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 168 1054 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Pi
+Encoding: 928 928 119
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 169 1055 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Rho
+Encoding: 929 929 120
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 170 1056 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Sigma
+Encoding: 931 931 121
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+473 687 m 1
+ 105 687 l 1
+ 329 367 l 1
+ 105 47 l 1
+ 473 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: Tau
+Encoding: 932 932 122
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 172 1058 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Upsilon
+Encoding: 933 933 123
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 57 89 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Phi
+Encoding: 934 934 124
+Width: 723
+Flags: W
+LayerCount: 2
+Fore
+Refer: 174 1060 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Chi
+Encoding: 935 935 125
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 175 1061 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: Psi
+Encoding: 936 936 126
+Width: 777
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 0
+ 158.333333333 687 185 655 185 591 c 2
+ 185 439 l 2
+ 185 353.666666667 227.666666667 311 313 311 c 2
+ 465 311 l 2
+ 550.333333333 311 593 353.666666667 593 439 c 2
+ 593 591 l 2
+ 593 655 619.666666667 687 673 687 c 1024
+389 687 m 1
+ 389 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni03A9
+Encoding: 937 937 127
+Width: 803
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 297 47 l 1
+ 297 199 l 1
+ 201 239 161 311 161 439 c 0
+ 161 591 249 687 401 687 c 0
+ 553 687 641 591 641 439 c 0
+ 641 311 601 239 505 199 c 1
+ 505 47 l 1
+ 697 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: alpha
+Encoding: 945 945 128
+Width: 618
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+481 495 m 1
+ 369 159 l 2
+ 342.333333333 84.3333333333 297 47 233 47 c 0
+ 145 47 105 119 105 271 c 0
+ 105 423 145 495 233 495 c 0
+ 305 495 345 439 377 295 c 0
+ 409 151 433 47 513 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: beta
+Encoding: 946 946 129
+Width: 531
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 -145 m 1
+ 105 527 l 2
+ 105 633.666666667 153 687 249 687 c 0
+ 345 687 393 641.666666667 393 551 c 0
+ 393 460.333333333 345 415 249 415 c 2
+ 217 415 l 1025
+249 415 m 0
+ 366.333333333 415 425 353.666666667 425 231 c 0
+ 425 108.333333333 371.666666667 47 265 47 c 0
+ 158.333333333 47 105 100.333333333 105 207 c 1024
+EndSplineSet
+EndChar
+
+StartChar: gamma
+Encoding: 947 947 130
+Width: 563
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 0
+ 225 495 265 199 265 -145 c 1024
+265 -25 m 0
+ 275.666666667 129.666666667 339.666666667 303 457 495 c 1024
+EndSplineSet
+EndChar
+
+StartChar: delta
+Encoding: 948 948 131
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+401 663 m 0
+ 273 711 137 687 137 607 c 0
+ 137 503 417 463 417 303 c 2
+ 417 207 l 2
+ 417 103 361 47 261 47 c 0
+ 161 47 105 103 105 207 c 2
+ 105 279 l 2
+ 105 385.666666667 157 439 261 439 c 0
+ 306.333333333 439 345 425.666666667 377 399 c 1024
+EndSplineSet
+EndChar
+
+StartChar: epsilon
+Encoding: 949 949 132
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+393 407 m 0
+ 366.333333333 465.666666667 323.666666667 495 265 495 c 0
+ 169 495 121 459 121 387 c 0
+ 121 315 169 279 265 279 c 2
+ 297 279 l 1025
+265 279 m 0
+ 158.333333333 279 105 240.333333333 105 163 c 0
+ 105 85.6666666667 155.666666667 47 257 47 c 0
+ 331.666666667 47 382.333333333 76.3333333333 409 135 c 1024
+EndSplineSet
+EndChar
+
+StartChar: zeta
+Encoding: 950 950 133
+Width: 499
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 393 687 l 1
+ 209 471 105 335 105 215 c 0
+ 105 15 393 111 393 -41 c 0
+ 393 -83.6666666667 374.333333333 -118.333333333 337 -145 c 1024
+EndSplineSet
+EndChar
+
+StartChar: eta
+Encoding: 951 951 134
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 0
+ 142.333333333 479 161 433.666666667 161 359 c 2
+ 161 47 l 1025
+161 335 m 0
+ 161 439 217 495 317 495 c 0
+ 417 495 473 439 473 335 c 2
+ 473 -145 l 1025
+EndSplineSet
+EndChar
+
+StartChar: theta
+Encoding: 952 952 135
+Width: 547
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 231 m 2
+ 105 503 l 2
+ 105 623 169 687 273 687 c 0
+ 377 687 441 623 441 503 c 2
+ 441 231 l 2
+ 441 111 377 47 273 47 c 0
+ 169 47 105 111 105 231 c 2
+105 367 m 1
+ 441 367 l 1025
+EndSplineSet
+EndChar
+
+StartChar: iota
+Encoding: 953 953 136
+Width: 291
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 151 l 2
+ 105 97.6666666667 131.666666667 63 185 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: kappa
+Encoding: 954 954 137
+Width: 545
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 0
+ 126.333333333 473.666666667 137 439 137 391 c 2
+ 137 47 l 1025
+137 191 m 1
+ 417 495 l 1025
+265 330.2 m 1
+ 361 119 l 2
+ 377 81.6666666667 403.666666667 57.6666666667 441 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: lambda
+Encoding: 955 955 138
+Width: 570
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+193 687 m 0
+ 241 687 273 657.666666667 289 599 c 2
+ 417 127 l 2
+ 427.666666667 89.6666666667 443.666666667 63 465 47 c 1024
+105 47 m 1
+ 305 539.8 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni03BC
+Encoding: 956 956 139
+Width: 594
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 -145 m 1
+ 105 495 l 1025
+105 207 m 0
+ 105 103 161 47 261 47 c 0
+ 361 47 417 103 417 207 c 2
+ 417 495 l 1025
+417 183 m 0
+ 417 113.666666667 441 68.3333333333 489 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: nu
+Encoding: 957 957 140
+Width: 530
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 225 47 l 1
+ 377 183 425 319 417 495 c 1024
+EndSplineSet
+EndChar
+
+StartChar: xi
+Encoding: 958 958 141
+Width: 488
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+129 687 m 1
+ 401 687 l 1025
+297 687 m 0
+ 190.333333333 687 137 647 137 567 c 0
+ 137 492.333333333 185 455 281 455 c 2
+ 321 455 l 1025
+281 455 m 0
+ 179.666666667 455 129 420.333333333 129 351 c 0
+ 129 287 182.333333333 255 289 255 c 1024
+265 255 m 0
+ 158.333333333 255 105 220.333333333 105 151 c 0
+ 105 15 393 111 393 -41 c 0
+ 393 -83.6666666667 374.333333333 -118.333333333 337 -145 c 1024
+EndSplineSet
+EndChar
+
+StartChar: omicron
+Encoding: 959 959 142
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: pi
+Encoding: 960 960 143
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 479 m 1
+ 473 479 l 1025
+185 479 m 1
+ 185 199 l 2
+ 185 124.333333333 163.666666667 73.6666666667 121 47 c 1024
+385 479 m 1
+ 385 183 l 2
+ 385 113.666666667 409 68.3333333333 457 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: rho
+Encoding: 961 961 144
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 -145 m 1
+ 105 207 l 1025
+EndSplineSet
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: sigma1
+Encoding: 962 962 145
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+409 407 m 0
+ 382.333333333 465.666666667 331.666666667 495 257 495 c 0
+ 153 495 105 431 105 279 c 2
+ 105 207 l 2
+ 105 15 393 111 393 -41 c 0
+ 393 -83.6666666667 374.333333333 -118.333333333 337 -145 c 1024
+EndSplineSet
+EndChar
+
+StartChar: sigma
+Encoding: 963 963 146
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+473 495 m 1
+ 261 495 l 1025
+EndSplineSet
+Refer: 200 1086 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: tau
+Encoding: 964 964 147
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 487 m 1
+ 409 487 l 1025
+241 487 m 1
+ 241 183 l 2
+ 241 108.333333333 273 63 337 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: upsilon
+Encoding: 965 965 148
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 0
+ 142.333333333 479 161 436.333333333 161 367 c 2
+ 161 207 l 2
+ 161 103 217 47 317 47 c 0
+ 417 47 473 103 473 207 c 2
+ 473 343 l 2
+ 473 407 462.333333333 457.666666667 441 495 c 1024
+EndSplineSet
+EndChar
+
+StartChar: phi
+Encoding: 966 966 149
+Width: 635
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 431 m 1
+ 105 231 l 2
+ 105 108.333333333 169 47 297 47 c 2
+ 369 47 l 2
+ 475.666666667 47 529 103 529 215 c 2
+ 529 359 l 2
+ 529 449.666666667 494.333333333 495 425 495 c 0
+ 355.666666667 495 321 449.666666667 321 359 c 2
+ 321 -145 l 1025
+EndSplineSet
+EndChar
+
+StartChar: chi
+Encoding: 967 967 150
+Width: 563
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 0
+ 142.333333333 489.666666667 174.333333333 457.666666667 201 399 c 2
+ 401 -57 l 2
+ 422.333333333 -105 441 -134.333333333 457 -145 c 1024
+113 -145 m 1
+ 441 495 l 1025
+EndSplineSet
+EndChar
+
+StartChar: psi
+Encoding: 968 968 151
+Width: 755
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 0
+ 137 479 153 439 153 375 c 2
+ 153 223 l 2
+ 153 111 222.333333333 55 361 55 c 2
+ 393 55 l 2
+ 531.666666667 55 601 111 601 223 c 2
+ 601 375 l 2
+ 601 439 617 479 649 495 c 1024
+377 495 m 1
+ 377 -145 l 1025
+EndSplineSet
+EndChar
+
+StartChar: omega
+Encoding: 969 969 152
+Width: 706
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+169 495 m 0
+ 129 439 105 359 105 247 c 0
+ 105 113.666666667 147.666666667 47 233 47 c 0
+ 313 47 353 95 353 191 c 2
+ 353 295 l 1025
+353 191 m 0
+ 353 95 393 47 473 47 c 0
+ 558.333333333 47 601 113.666666667 601 247 c 0
+ 601 359 577 439 537 495 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0401
+Encoding: 1025 1025 153
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+189 879 m 1
+ 189 879 l 1025
+389 879 m 1
+ 389 879 l 1025
+EndSplineSet
+Refer: 159 1045 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni0410
+Encoding: 1040 1040 154
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 289 687 l 1
+ 473 47 l 1025
+155.6 223 m 1
+ 422.4 223 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0411
+Encoding: 1041 1041 155
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+457 687 m 1
+ 105 687 l 1
+ 105 47 l 1
+ 297 47 l 2
+ 409 47 473 103 473 211 c 0
+ 473 319 409 375 297 375 c 2
+ 105 375 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0412
+Encoding: 1042 1042 156
+Width: 587
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 297 687 l 2
+ 409 687 465 631 465 531 c 0
+ 465 431 409 375 297 375 c 2
+ 105 375 l 1025
+297 375 m 0
+ 417 375 481 319 481 211 c 0
+ 481 103 417 47 297 47 c 2
+ 105 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0413
+Encoding: 1043 1043 157
+Width: 571
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 465 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0414
+Encoding: 1044 1044 158
+Width: 659
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 -33 m 1
+ 105 47 l 1
+ 553 47 l 1
+ 553 -33 l 1025
+113 47 m 0
+ 169 135 177 191 185 335 c 2
+ 201 687 l 1
+ 489 687 l 1
+ 489 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0415
+Encoding: 1045 1045 159
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+473 687 m 1
+ 105 687 l 1
+ 105 47 l 1
+ 473 47 l 1025
+105 375 m 1
+ 401 375 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0416
+Encoding: 1046 1046 160
+Width: 722
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 313 367 l 1
+ 105 47 l 1025
+361 47 m 1
+ 361 687 l 1025
+313 367 m 1
+ 409 367 l 1025
+617 687 m 1
+ 409 367 l 1
+ 617 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0417
+Encoding: 1047 1047 161
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 583 m 0
+ 141 655 201 687 289 687 c 0
+ 401 687 465 631 465 531 c 0
+ 465 431 401 375 297 375 c 2
+ 225 375 l 1025
+297 375 m 0
+ 409 375 473 319 473 215 c 0
+ 473 111 401 47 289 47 c 0
+ 201 47 141 79 105 151 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0418
+Encoding: 1048 1048 162
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1
+ 473 687 l 1
+ 473 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0419
+Encoding: 1049 1049 163
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+177 887 m 0
+ 251.666666667 833.666666667 326.333333333 833.666666667 401 887 c 1024
+EndSplineSet
+Refer: 162 1048 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni041A
+Encoding: 1050 1050 164
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1025
+105 215 m 1
+ 457 687 l 1025
+248.2 407 m 1
+ 473 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni041B
+Encoding: 1051 1051 165
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 209 567 l 2
+ 225 647 257 687 329 687 c 2
+ 473 687 l 1
+ 473 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni041C
+Encoding: 1052 1052 166
+Width: 739
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 369 311 l 1
+ 633 687 l 1
+ 633 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni041D
+Encoding: 1053 1053 167
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1025
+105 367 m 1
+ 473 367 l 1025
+473 687 m 1
+ 473 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni041E
+Encoding: 1054 1054 168
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+Refer: 16 48 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni041F
+Encoding: 1055 1055 169
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 473 687 l 1
+ 473 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0420
+Encoding: 1056 1056 170
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 297 687 l 2
+ 409 687 473 623 473 515 c 0
+ 473 407 409 343 297 343 c 2
+ 105 343 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0421
+Encoding: 1057 1057 171
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+473 551 m 0
+ 449 639 385 687 289 687 c 0
+ 169 687 105 615 105 503 c 2
+ 105 231 l 2
+ 105 119 169 47 289 47 c 0
+ 385 47 449 95 473 183 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0422
+Encoding: 1058 1058 172
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 473 687 l 1025
+289 687 m 1
+ 289 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0423
+Encoding: 1059 1059 173
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 233 335 l 1
+ 352.6 335 l 1025
+473 687 m 1
+ 301 183 l 2
+ 265.8 79.8 225 47 145 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0424
+Encoding: 1060 1060 174
+Width: 723
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+361 687 m 1
+ 361 47 l 1025
+361 591 m 0
+ 529 591 617 519 617 367 c 0
+ 617 215 529 143 361 143 c 0
+ 193 143 105 215 105 367 c 0
+ 105 519 193 591 361 591 c 0
+EndSplineSet
+EndChar
+
+StartChar: uni0425
+Encoding: 1061 1061 175
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 473 47 l 1025
+105 47 m 1
+ 473 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0426
+Encoding: 1062 1062 176
+Width: 595
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1
+ 489 47 l 1
+ 489 -57 l 1025
+433 47 m 1
+ 433 687 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0427
+Encoding: 1063 1063 177
+Width: 563
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 479 l 2
+ 105 388.333333333 150.333333333 343 241 343 c 2
+ 457 343 l 1025
+457 687 m 1
+ 457 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0428
+Encoding: 1064 1064 178
+Width: 723
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1
+ 617 47 l 1
+ 617 687 l 1025
+361 687 m 1
+ 361 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0429
+Encoding: 1065 1065 179
+Width: 771
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1
+ 665 47 l 1
+ 665 -57 l 1025
+361 687 m 1
+ 361 47 l 1025
+617 687 m 1
+ 617 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni042A
+Encoding: 1066 1066 180
+Width: 683
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 225 687 l 1
+ 225 47 l 1
+ 401 47 l 2
+ 513 47 577 107 577 215 c 0
+ 577 323 513 383 401 383 c 2
+ 225 383 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni042B
+Encoding: 1067 1067 181
+Width: 723
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1
+ 265 47 l 2
+ 369 47 425 111 425 215 c 0
+ 425 319 369 383 265 383 c 2
+ 105 383 l 1025
+617 687 m 1
+ 617 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni042C
+Encoding: 1068 1068 182
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1
+ 297 47 l 2
+ 409 47 473 107 473 215 c 0
+ 473 323 409 383 297 383 c 2
+ 105 383 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni042D
+Encoding: 1069 1069 183
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 583 m 0
+ 141 655 201 687 289 687 c 0
+ 409 687 473 615 473 503 c 2
+ 473 231 l 2
+ 473 119 409 47 289 47 c 0
+ 201 47 137 87 105 159 c 1024
+209 375 m 1
+ 473 375 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni042E
+Encoding: 1070 1070 184
+Width: 739
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 687 m 1
+ 105 47 l 1025
+105 367 m 1
+ 281 367 l 1025
+281 231 m 2
+ 281 503 l 2
+ 281 623 345 687 457 687 c 0
+ 569 687 633 623 633 503 c 2
+ 633 231 l 2
+ 633 111 569 47 457 47 c 0
+ 345 47 281 111 281 231 c 2
+EndSplineSet
+EndChar
+
+StartChar: uni042F
+Encoding: 1071 1071 185
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+473 47 m 1
+ 473 687 l 1
+ 281 687 l 2
+ 169 687 105 623 105 515 c 0
+ 105 407 169 343 281 343 c 2
+ 473 343 l 1025
+273 343 m 1
+ 105 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0430
+Encoding: 1072 1072 186
+Width: 578
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+113 391 m 0
+ 137 463 185 495 265 495 c 0
+ 361 495 409 449.666666667 409 359 c 2
+ 409 183 l 2
+ 409 92.3333333333 358.333333333 47 257 47 c 0
+ 155.666666667 47 105 88.3333333333 105 171 c 0
+ 105 253.666666667 155.666666667 295 257 295 c 2
+ 409 295 l 1025
+409 183 m 0
+ 409 108.333333333 430.333333333 63 473 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0431
+Encoding: 1073 1073 187
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 231 m 1
+ 105 495 l 2
+ 105 623 166.333333333 687 289 687 c 0
+ 353 687 393 687 417 711 c 1024
+105 235 m 0
+ 105 359 153 423 261 423 c 0
+ 369 423 417 359 417 235 c 0
+ 417 111 369 47 261 47 c 0
+ 153 47 105 111 105 235 c 0
+EndSplineSet
+EndChar
+
+StartChar: uni0432
+Encoding: 1074 1074 188
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 231 m 1
+ 105 535 l 2
+ 105 631 161 687 249 687 c 0
+ 329 687 385 639 385 567 c 0
+ 385 479 305 455 225 415 c 2
+ 105 359 l 1025
+105 231 m 0
+ 105 359 161 415 261 415 c 0
+ 361 415 417 359 417 231 c 0
+ 417 103 361 47 261 47 c 0
+ 161 47 105 103 105 231 c 0
+EndSplineSet
+EndChar
+
+StartChar: uni0433
+Encoding: 1075 1075 189
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 391 m 0
+ 129 463 185 495 257 495 c 0
+ 353 495 401 455 401 391 c 0
+ 401 247 105 311 105 159 c 0
+ 105 87 161 47 257 47 c 0
+ 337 47 387.666666667 81.6666666667 409 151 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0434
+Encoding: 1076 1076 190
+Width: 586
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+153 607 m 0
+ 179.666666667 660.333333333 222.333333333 687 281 687 c 0
+ 371.666666667 687 417 636.333333333 417 535 c 2
+ 417 175 l 2
+ 417 105.666666667 438.333333333 63 481 47 c 1024
+105 235 m 0
+ 105 359 153 423 261 423 c 0
+ 369 423 417 359 417 235 c 0
+ 417 111 369 47 261 47 c 0
+ 153 47 105 111 105 235 c 0
+EndSplineSet
+EndChar
+
+StartChar: uni0435
+Encoding: 1077 1077 191
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+Refer: 69 101 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni0436
+Encoding: 1078 1078 192
+Width: 722
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 241 271 l 1
+ 105 47 l 1025
+241 271 m 1
+ 481 271 l 1025
+361 495 m 1
+ 361 47 l 1025
+617 495 m 1
+ 481 271 l 1
+ 617 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0437
+Encoding: 1079 1079 193
+Width: 514
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+113 407 m 0
+ 134.333333333 465.666666667 182.333333333 495 257 495 c 0
+ 345 495 393 455 393 387 c 0
+ 393 319 345 279 265 279 c 2
+ 217 279 l 1025
+265 279 m 0
+ 353 279 409 239 409 163 c 0
+ 409 87 353 47 257 47 c 0
+ 182.333333333 47 131.666666667 76.3333333333 105 135 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0438
+Encoding: 1080 1080 194
+Width: 587
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 199 l 2
+ 105 97.6666666667 157 47 261 47 c 0
+ 365 47 417 97.6666666667 417 199 c 2
+ 417 495 l 1025
+417 183 m 0
+ 417 108.333333333 438.333333333 63 481 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0439
+Encoding: 1081 1081 195
+Width: 587
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+149 695 m 0
+ 223.666666667 641.666666667 298.333333333 641.666666667 373 695 c 1024
+EndSplineSet
+Refer: 194 1080 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni043A
+Encoding: 1082 1082 196
+Width: 522
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 495 l 1025
+105 191 m 1
+ 401 495 l 1025
+241 330.68 m 1
+ 417 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni043B
+Encoding: 1083 1083 197
+Width: 554
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 0
+ 161 71 185 127 193 279 c 2
+ 197 351 l 2
+ 202.333333333 447 246.333333333 495 329 495 c 2
+ 449 495 l 1
+ 449 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni043C
+Encoding: 1084 1084 198
+Width: 675
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 495 l 1
+ 337 247 l 1
+ 569 495 l 1
+ 569 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni043D
+Encoding: 1085 1085 199
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 47 l 1025
+105 271 m 1
+ 417 271 l 1025
+417 495 m 1
+ 417 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni043E
+Encoding: 1086 1086 200
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 207 m 2
+ 105 335 l 2
+ 105 439 161 495 261 495 c 0
+ 361 495 417 439 417 335 c 2
+ 417 207 l 2
+ 417 103 361 47 261 47 c 0
+ 161 47 105 103 105 207 c 2
+EndSplineSet
+EndChar
+
+StartChar: uni043F
+Encoding: 1087 1087 201
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 495 l 1
+ 417 495 l 1
+ 417 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0440
+Encoding: 1088 1088 202
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 -145 m 1
+ 105 495 l 1
+ 241 495 l 2
+ 358.333333333 495 417 439 417 327 c 2
+ 417 215 l 2
+ 417 103 358.333333333 47 241 47 c 2
+ 105 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0441
+Encoding: 1089 1089 203
+Width: 514
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+409 399 m 0
+ 387.666666667 463 338.333333333 495 261 495 c 0
+ 161 495 105 439 105 335 c 2
+ 105 207 l 2
+ 105 103 161 47 261 47 c 0
+ 338.333333333 47 387.666666667 79 409 143 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0442
+Encoding: 1090 1090 204
+Width: 723
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 0
+ 137 473.666666667 153 433.666666667 153 375 c 2
+ 153 47 l 1025
+153 359 m 0
+ 153 449.666666667 191.666666667 495 269 495 c 0
+ 346.333333333 495 385 449.666666667 385 359 c 2
+ 385 47 l 1025
+385 359 m 0
+ 385 449.666666667 423.666666667 495 501 495 c 0
+ 578.333333333 495 617 449.666666667 617 359 c 2
+ 617 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0443
+Encoding: 1091 1091 205
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 257 47 l 1025
+417 495 m 1
+ 233 -25 l 2
+ 206.333333333 -105 166.333333333 -145 113 -145 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0444
+Encoding: 1092 1092 206
+Width: 723
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+361 535 m 1
+ 361 -145 l 1025
+105 231 m 2
+ 105 311 l 2
+ 105 433.666666667 169 495 297 495 c 2
+ 425 495 l 2
+ 553 495 617 433.666666667 617 311 c 2
+ 617 231 l 2
+ 617 108.333333333 553 47 425 47 c 2
+ 297 47 l 2
+ 169 47 105 108.333333333 105 231 c 2
+EndSplineSet
+EndChar
+
+StartChar: uni0445
+Encoding: 1093 1093 207
+Width: 513
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 409 47 l 1025
+105 47 m 1
+ 409 495 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0446
+Encoding: 1094 1094 208
+Width: 571
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 47 l 1
+ 465 47 l 1
+ 465 -41 l 1025
+417 47 m 1
+ 417 495 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0447
+Encoding: 1095 1095 209
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 391 l 2
+ 105 316.333333333 142.333333333 279 217 279 c 2
+ 409 279 l 1025
+409 495 m 1
+ 409 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0448
+Encoding: 1096 1096 210
+Width: 739
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 183 l 2
+ 105 92.3333333333 143.666666667 47 221 47 c 0
+ 298.333333333 47 337 92.3333333333 337 183 c 2
+ 337 495 l 1025
+337 183 m 0
+ 337 92.3333333333 375.666666667 47 453 47 c 0
+ 530.333333333 47 569 92.3333333333 569 183 c 2
+ 569 495 l 1025
+569 175 m 0
+ 569 105.666666667 590.333333333 63 633 47 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni0449
+Encoding: 1097 1097 211
+Width: 755
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 183 l 2
+ 105 92.3333333333 143.666666667 47 221 47 c 0
+ 298.333333333 47 337 92.3333333333 337 183 c 2
+ 337 495 l 1025
+337 183 m 0
+ 337 92.3333333333 375.666666667 47 453 47 c 0
+ 530.333333333 47 569 92.3333333333 569 183 c 2
+ 569 495 l 1025
+569 175 m 0
+ 569 47 649 71 649 -41 c 1024
+EndSplineSet
+EndChar
+
+StartChar: uni044A
+Encoding: 1098 1098 212
+Width: 603
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 217 495 l 1
+ 217 47 l 1
+ 361 47 l 2
+ 451.666666667 47 497 87 497 167 c 0
+ 497 247 451.666666667 287 361 287 c 2
+ 217 287 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni044B
+Encoding: 1099 1099 213
+Width: 651
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 47 l 1
+ 249 47 l 2
+ 334.333333333 47 377 87 377 167 c 0
+ 377 247 334.333333333 287 249 287 c 2
+ 105 287 l 1025
+545 495 m 1
+ 545 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni044C
+Encoding: 1100 1100 214
+Width: 507
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 47 l 1
+ 265 47 l 2
+ 355.666666667 47 401 87 401 167 c 0
+ 401 247 355.666666667 287 265 287 c 2
+ 105 287 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni044D
+Encoding: 1101 1101 215
+Width: 522
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 399 m 0
+ 131.666666667 463 183.666666667 495 261 495 c 0
+ 361 495 417 439 417 335 c 2
+ 417 207 l 2
+ 417 103 361 47 261 47 c 0
+ 183.666666667 47 131.666666667 79 105 143 c 1024
+233 279 m 1
+ 417 279 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni044E
+Encoding: 1102 1102 216
+Width: 699
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 495 m 1
+ 105 47 l 1025
+105 271 m 1
+ 281 271 l 1025
+281 207 m 2
+ 281 335 l 2
+ 281 439 337 495 437 495 c 0
+ 537 495 593 439 593 335 c 2
+ 593 207 l 2
+ 593 103 537 47 437 47 c 0
+ 337 47 281 103 281 207 c 2
+EndSplineSet
+EndChar
+
+StartChar: uni044F
+Encoding: 1103 1103 217
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+409 47 m 1
+ 409 495 l 1
+ 249 495 l 2
+ 158.333333333 495 113 455 113 375 c 0
+ 113 295 158.333333333 255 249 255 c 2
+ 409 255 l 1025
+217 255 m 1
+ 105 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni0451
+Encoding: 1105 1105 218
+Width: 523
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+169 687 m 1
+ 169 687 l 1025
+353 687 m 1
+ 353 687 l 1025
+EndSplineSet
+Refer: 69 101 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni2010
+Encoding: 8208 8208 219
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+Refer: 13 45 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni2011
+Encoding: 8209 8209 220
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+Refer: 13 45 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: endash
+Encoding: 8211 8211 221
+Width: 675
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 569 367 l 1025
+EndSplineSet
+EndChar
+
+StartChar: emdash
+Encoding: 8212 8212 222
+Width: 923
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 817 367 l 1025
+EndSplineSet
+EndChar
+
+StartChar: quoteleft
+Encoding: 8216 8216 223
+Width: 275
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 543 m 1
+ 169 679 l 1025
+EndSplineSet
+EndChar
+
+StartChar: quoteright
+Encoding: 8217 8217 224
+Width: 275
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+169 679 m 1
+ 105 543 l 1025
+EndSplineSet
+EndChar
+
+StartChar: quotedblleft
+Encoding: 8220 8220 225
+Width: 451
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 543 m 1
+ 169 679 l 1025
+281 543 m 1
+ 345 679 l 1025
+EndSplineSet
+EndChar
+
+StartChar: quotedblright
+Encoding: 8221 8221 226
+Width: 451
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+169 679 m 1
+ 105 543 l 1025
+345 679 m 1
+ 281 543 l 1025
+EndSplineSet
+EndChar
+
+StartChar: quotedblbase
+Encoding: 8222 8222 227
+Width: 451
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+169 103 m 1
+ 105 -33 l 1025
+345 103 m 1
+ 281 -33 l 1025
+EndSplineSet
+EndChar
+
+StartChar: ellipsis
+Encoding: 8230 8230 228
+Width: 627
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 47 l 1025
+313 47 m 1
+ 313 47 l 1025
+521 47 m 1
+ 521 47 l 1025
+EndSplineSet
+EndChar
+
+StartChar: uni2116
+Encoding: 8470 8470 229
+Width: 915
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 441 47 l 1
+ 441 687 l 1025
+609 443 m 0
+ 609 525.666666667 641 567 705 567 c 0
+ 769 567 801 525.666666667 801 443 c 0
+ 801 360.333333333 769 319 705 319 c 0
+ 641 319 609 360.333333333 609 443 c 0
+601 143 m 1
+ 809 143 l 1025
+EndSplineSet
+EndChar
+
+StartChar: Omega
+Encoding: 8486 8486 230
+Width: 803
+Flags: W
+LayerCount: 2
+Fore
+Refer: 127 937 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: arrowleft
+Encoding: 8592 8592 231
+Width: 723
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 617 367 l 1025
+289 551 m 1
+ 105 367 l 1
+ 289 183 l 1025
+EndSplineSet
+EndChar
+
+StartChar: arrowright
+Encoding: 8594 8594 232
+Width: 723
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 367 m 1
+ 617 367 l 1025
+433 551 m 1
+ 617 367 l 1
+ 433 183 l 1025
+EndSplineSet
+EndChar
+
+StartChar: Delta
+Encoding: 8710 8710 233
+Width: 803
+Flags: W
+LayerCount: 2
+Fore
+Refer: 107 916 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: minus
+Encoding: 8722 8722 234
+Width: 515
+Flags: W
+LayerCount: 2
+Fore
+Refer: 13 45 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: radical
+Encoding: 8730 8730 235
+Width: 691
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 487 m 1
+ 177 487 l 1
+ 249 47 l 1
+ 457 695 l 1
+ 585 695 l 1025
+EndSplineSet
+EndChar
+
+StartChar: infinity
+Encoding: 8734 8734 236
+Width: 770
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+385 367 m 0
+ 329 431 289 487 217 487 c 0
+ 65 487 65 247 217 247 c 0
+ 289 247 329 303 385 367 c 0
+ 441 431 481 487 553 487 c 0
+ 705 487 705 247 553 247 c 0
+ 481 247 441 303 385 367 c 0
+EndSplineSet
+EndChar
+
+StartChar: approxequal
+Encoding: 8776 8776 237
+Width: 578
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 399 m 0
+ 201 615 377 279 473 495 c 1024
+105 215 m 0
+ 201 431 377 95 473 311 c 1024
+EndSplineSet
+EndChar
+
+StartChar: notequal
+Encoding: 8800 8800 238
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 455 m 1
+ 473 455 l 1025
+105 279 m 1
+ 473 279 l 1025
+169 119 m 1
+ 409 615 l 1025
+EndSplineSet
+EndChar
+
+StartChar: lessequal
+Encoding: 8804 8804 239
+Width: 547
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+441 623 m 1
+ 105 447 l 1
+ 441 271 l 1025
+105 95 m 1
+ 441 95 l 1025
+EndSplineSet
+EndChar
+
+StartChar: greaterequal
+Encoding: 8805 8805 240
+Width: 547
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 623 m 1
+ 441 447 l 1
+ 105 271 l 1025
+105 95 m 1
+ 441 95 l 1025
+EndSplineSet
+EndChar
+EndChars
+EndSplineFont
