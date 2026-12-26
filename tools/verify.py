@@ -4,7 +4,7 @@ from shapely import MultiLineString, distance, points
 from fontTools.pens.basePen import BasePen
 from fontTools.svgLib.path import parse_path
 from fontTools.ttLib import TTFont
-from draw import HERE, OPTICAL, read_paths
+
 
 
 class Samples(BasePen):
@@ -36,29 +36,29 @@ class Samples(BasePen):
         self._lineTo(self.paths[-1][0])
 
 
-def deviation(font, ch, spec, radius):
+def deviation(font, ch, spec, radius, factor):
     glyph = font.getBestCmap()[ord(ch)]
     outline, skeleton = Samples(), Samples()
     font['glyf'][glyph].draw(outline, font['glyf'])
     data = np.vstack(outline.paths)
     parse_path(spec, skeleton)
-    if ch == '9':
-        # The axis is the rotated six. Undo that transform on its contour.
-        data = np.array([font['hmtx'][glyph][0] - 1, 640 + 2*radius]) - data
     xs = np.vstack(skeleton.paths)[:, 0]
     x = (font['hmtx'][glyph][0] - 1) / 2 - 4 * (xs.min() + xs.max())
     lines = MultiLineString([np.array(a)*8 + [x, radius] for a in skeleton.paths])
-    errors = abs(distance(points(data), lines) - radius * OPTICAL.get(ch, 1))
+    errors = abs(distance(points(data), lines) - radius * factor)
     return float(errors.max())
 
 
-if __name__ == '__main__':
-    for style, r in [('Light', 35), ('Regular', 47), ('Bold', 59)]:
-        font = TTFont(HERE.parent / 'fonts' / f'Stamp2930Bezier-{style}.ttf')
-        errors = {ch: deviation(font, ch, spec, r) for ch, spec in read_paths().items()}
+def verify(root, data, settings):
+    for style, spec in settings['styles'].items():
+        font = TTFont(root / 'Bezier' / f'Stamp2930Bezier-{style}.ttf')
+        cmap = font.getBestCmap()
+        errors = {ch: deviation(font, ch, axis, spec['stroke']/2,
+                                settings['optical'].get(ch, 1))
+                  for ch, axis in data['paths'].items()
+                  if len(ch) == 1 and not font['glyf'][cmap[ord(ch)]].isComposite()}
         print(style, len(errors), 'axes, maximum sampled radius error:',
               round(max(errors.values()), 3), 'font units')
-        print(' '.join(f'{ch}={errors[ch]:.3f}' for ch in '2569'))
         outliers = {ch: err for ch, err in errors.items() if not err <= 1.0}
         if outliers:
             raise ValueError(outliers)

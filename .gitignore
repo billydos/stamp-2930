@@ -5,6 +5,4 @@ __pycache__/
 *.bak
 .DS_Store
 Thumbs.db
-/Bezier/draft/
-/Skeleton/output/
-/Skeleton/.venv/
+/.venv/

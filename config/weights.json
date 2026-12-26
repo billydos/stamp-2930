@@ -1,0 +1,8 @@
+{
+  "styles": {
+    "Light":   {"stroke": 70,  "weight": 300, "wider": "Vksx«»Ψκνωзкхэ"},
+    "Regular": {"stroke": 94,  "weight": 400},
+    "Bold":    {"stroke": 118, "weight": 700, "narrower": "<>WX^w{}ΧςЖЛХ"}
+  },
+  "optical": {"@": 0.8, "$": 0.8, "%": 0.8, "ξ": 0.8}
+}

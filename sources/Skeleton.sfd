@@ -3,8 +3,8 @@ FontName: Stamp2930-Skeleton
 FullName: Stamp 2930 Skeleton
 FamilyName: Stamp 2930 Skeleton
 Weight: Regular
-UComments: "Centerlines for Stamp 2930 Bezier. Build with Skeleton/build.py. Open paths are intentional."
-Version: 1.200
+UComments: "Centerlines for Stamp 2930. Build with tools/build.py. Open paths are intentional."
+Version: 1.300
 StrokeWidth: 94
 ItalicAngle: 0
 UnderlinePosition: -100
@@ -36,6 +36,7 @@ HheadAOffset: 1
 HheadDescent: 0
 HheadDOffset: 1
 OS2Vendor: 'PfEd'
+Lookup: 258 0 0 "Stamp Kern" { "Pairs"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > ) ]
 DEI: 91125
 Encoding: UnicodeFull
 UnicodeInterp: none
@@ -43,7 +44,7 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-BeginChars: 1114112 241
+BeginChars: 1114113 242
 
 StartChar: space
 Encoding: 32 32 0
@@ -540,6 +541,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 154 1040 N 1 0 0 1 0 0 2
+Kerns2: 52 -60 "Pairs" 54 -56 "Pairs" 55 -56 "Pairs" 57 -56 "Pairs" 122 -60 "Pairs" 123 -56 "Pairs" 172 -60 "Pairs"
 EndChar
 
 StartChar: B
@@ -675,6 +677,7 @@ SplineSet
  105 47 l 1
  465 47 l 1025
 EndSplineSet
+Kerns2: 52 -56 "Pairs" 54 -56 "Pairs" 55 -56 "Pairs" 57 -56 "Pairs"
 EndChar
 
 StartChar: M
@@ -707,6 +710,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 168 1054 N 1 0 0 1 0 0 2
+Kerns2: 33 -16 "Pairs" 154 -16 "Pairs"
 EndChar
 
 StartChar: P
@@ -716,6 +720,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 170 1056 N 1 0 0 1 0 0 2
+Kerns2: 33 -34 "Pairs" 104 -34 "Pairs" 154 -34 "Pairs"
 EndChar
 
 StartChar: Q
@@ -767,6 +772,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 172 1058 N 1 0 0 1 0 0 2
+Kerns2: 33 -60 "Pairs" 65 -42 "Pairs" 69 -42 "Pairs" 79 -42 "Pairs" 85 -42 "Pairs" 104 -60 "Pairs" 154 -60 "Pairs"
 EndChar
 
 StartChar: U
@@ -795,6 +801,7 @@ SplineSet
  289 47 l 1
  473 687 l 1025
 EndSplineSet
+Kerns2: 33 -56 "Pairs" 65 -42 "Pairs" 69 -42 "Pairs" 79 -42 "Pairs" 85 -42 "Pairs" 104 -56 "Pairs"
 EndChar
 
 StartChar: W
@@ -810,6 +817,7 @@ SplineSet
  537 47 l 1
  649 687 l 1025
 EndSplineSet
+Kerns2: 33 -56 "Pairs" 65 -42 "Pairs" 69 -42 "Pairs" 79 -42 "Pairs" 85 -42 "Pairs" 104 -56 "Pairs"
 EndChar
 
 StartChar: X
@@ -834,6 +842,7 @@ SplineSet
 289 303 m 1
  289 47 l 1025
 EndSplineSet
+Kerns2: 33 -56 "Pairs" 65 -42 "Pairs" 69 -42 "Pairs" 79 -42 "Pairs" 85 -42 "Pairs" 104 -56 "Pairs"
 EndChar
 
 StartChar: Z
@@ -1474,6 +1483,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 154 1040 N 1 0 0 1 0 0 2
+Kerns2: 52 -60 "Pairs" 54 -56 "Pairs" 55 -56 "Pairs" 57 -56 "Pairs" 122 -60 "Pairs" 123 -56 "Pairs" 172 -60 "Pairs"
 EndChar
 
 StartChar: Beta
@@ -1642,6 +1652,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 170 1056 N 1 0 0 1 0 0 2
+Kerns2: 33 -34 "Pairs" 104 -34 "Pairs" 154 -34 "Pairs"
 EndChar
 
 StartChar: Sigma
@@ -1666,6 +1677,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 172 1058 N 1 0 0 1 0 0 2
+Kerns2: 33 -60 "Pairs" 104 -60 "Pairs" 154 -60 "Pairs"
 EndChar
 
 StartChar: Upsilon
@@ -1675,6 +1687,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 57 89 N 1 0 0 1 0 0 2
+Kerns2: 33 -56 "Pairs" 104 -56 "Pairs"
 EndChar
 
 StartChar: Phi
@@ -2178,6 +2191,7 @@ SplineSet
 155.6 223 m 1
  422.4 223 l 1025
 EndSplineSet
+Kerns2: 52 -60 "Pairs" 122 -60 "Pairs" 172 -60 "Pairs"
 EndChar
 
 StartChar: uni0411
@@ -2228,6 +2242,7 @@ SplineSet
  105 687 l 1
  465 687 l 1025
 EndSplineSet
+Kerns2: 154 -64 "Pairs" 186 -44 "Pairs" 191 -44 "Pairs" 200 -44 "Pairs" 203 -44 "Pairs" 218 -44 "Pairs"
 EndChar
 
 StartChar: uni0414
@@ -2360,6 +2375,7 @@ SplineSet
  473 687 l 1
  473 47 l 1025
 EndSplineSet
+Kerns2: 172 -32 "Pairs"
 EndChar
 
 StartChar: uni041C
@@ -2400,6 +2416,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 16 48 N 1 0 0 1 0 0 2
+Kerns2: 33 -16 "Pairs" 154 -16 "Pairs"
 EndChar
 
 StartChar: uni041F
@@ -2430,6 +2447,7 @@ SplineSet
  473 407 409 343 297 343 c 2
  105 343 l 1025
 EndSplineSet
+Kerns2: 33 -34 "Pairs" 104 -34 "Pairs" 154 -34 "Pairs"
 EndChar
 
 StartChar: uni0421
@@ -2460,6 +2478,7 @@ SplineSet
 289 687 m 1
  289 47 l 1025
 EndSplineSet
+Kerns2: 33 -60 "Pairs" 104 -60 "Pairs" 154 -60 "Pairs" 186 -44 "Pairs" 191 -44 "Pairs" 200 -44 "Pairs" 203 -44 "Pairs" 218 -44 "Pairs"
 EndChar
 
 StartChar: uni0423
@@ -2476,6 +2495,7 @@ SplineSet
  301 183 l 2
  265.8 79.8 225 47 145 47 c 1024
 EndSplineSet
+Kerns2: 154 -54 "Pairs" 186 -40 "Pairs" 191 -40 "Pairs" 200 -40 "Pairs" 217 -40 "Pairs"
 EndChar
 
 StartChar: uni0424
@@ -2493,6 +2513,7 @@ SplineSet
  193 143 105 215 105 367 c 0
  105 519 193 591 361 591 c 0
 EndSplineSet
+Kerns2: 33 -16 "Pairs" 154 -16 "Pairs"
 EndChar
 
 StartChar: uni0425
@@ -3543,6 +3564,23 @@ SplineSet
  105 271 l 1025
 105 95 m 1
  441 95 l 1025
+EndSplineSet
+EndChar
+
+StartChar: .notdef
+Encoding: 1114112 -1 241
+Width: 579
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+105 47 m 1
+ 105 687 l 1
+ 473 687 l 1
+ 473 47 l 1
+ 105 47 l 1
+105 47 m 1
+ 473 687 l 1025
 EndSplineSet
 EndChar
 EndChars

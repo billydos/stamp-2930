@@ -5,10 +5,6 @@ import sys
 
 import fontforge
 
-HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / 'Bezier' / 'design'))
-from masters import make_master
-
 
 class AxisPen:
     """Write SVG commands on the original 8-unit grid, y up."""
@@ -50,40 +46,65 @@ def export(source, output):
     try:
         if not font.strokedfont or font.layers[1].is_quadratic:
             raise ValueError('Expected a cubic Stroked font')
-        paths = {}
+        paths, widths, names, kern = {}, {}, {}, []
+        if font.em != 1000:
+            raise ValueError('Skeleton must have 1000 units per em')
         links = {}
         for glyph in font.glyphs():
-            if glyph.unicode < 0:
+            if glyph.unicode < 0 and glyph.glyphname != '.notdef':
                 continue
+            ch = chr(glyph.unicode) if glyph.unicode >= 0 else '.notdef'
+            widths[ch] = glyph.width
+            names[ch] = glyph.glyphname
+            for record in glyph.getPosSub('*'):
+                if record[1] != 'Pair':
+                    raise ValueError('Only horizontal kerning pairs are supported')
+                kern.append((glyph.glyphname, record[2], record[5]))
             count = len(glyph.foreground)
             if not count and len(glyph.references) == 1:
                 name, matrix, _ = glyph.references[0]
                 if matrix == (1, 0, 0, 1, 0, 0):
-                    links[chr(glyph.unicode)] = chr(font[name].unicode)
+                    links[ch] = chr(font[name].unicode)
             if glyph.references:
                 glyph.unlinkRef()
             pen = AxisPen()
             contours = list(glyph.foreground)
             # FontForge prepends components. Keep the original stroke order
             # for rho and sigma so the generated contours start at the same node.
-            if chr(glyph.unicode) in 'ρσ' and count:
+            if ch in 'ρσ' and count:
                 contours = contours[-count:] + contours[:-count]
             for contour in contours:
                 contour.draw(pen)
             if pen.commands:
-                paths[chr(glyph.unicode)] = ' '.join(pen.commands)
-        output.write_text(json.dumps([paths, links]), encoding='utf8')
+                paths[ch] = ' '.join(pen.commands)
+        output.write_text(json.dumps(dict(
+            paths=paths, links=links, widths=widths, names=names, kern=kern,
+            version=font.version)), encoding='utf8')
     finally:
         font.close()
 
 
-def generate(directory):
-    for style in ('Light', 'Regular', 'Bold'):
-        make_master(style, directory)
-        stem = 'Stamp2930Bezier-' + style
-        font = fontforge.open(str(directory / (stem + '.sfd')))
+def generate(work):
+    data = json.loads((work/'axes.json').read_text(encoding='utf8'))
+    for path in sorted((work/'draft').glob('*.ttf')):
+        font = fontforge.open(str(path))
         try:
-            font.generate(str(directory / (stem + '.ttf')), flags=('opentype', 'round'))
+            font.selection.all()
+            font.addExtrema()
+            font.round()
+            font.selection.none()
+            scripts = tuple((tag, ('dflt',)) for tag in ('DFLT', 'cyrl', 'grek', 'latn'))
+            font.addLookup('Stamp Kern', 'gpos_pair', (), (('kern', scripts),))
+            font.addLookupSubtable('Stamp Kern', 'Pairs')
+            for left, right, delta in data['kern']:
+                font[left].addPosSub('Pairs', right, delta)
+            errors = [(g.glyphname, g.validate(True)) for g in font.glyphs() if g.validate(True)]
+            if errors:
+                raise ValueError((path.name, errors))
+            family = 'Bezier' if 'Bezier' in path.name else 'Segments'
+            target = work/'fonts'/family
+            target.mkdir(parents=True, exist_ok=True)
+            font.generate(str(target/path.name), flags=('opentype', 'round'))
         finally:
             font.close()
 
@@ -93,5 +114,3 @@ if __name__ == '__main__':
         export(Path(sys.argv[2]), Path(sys.argv[3]))
     elif sys.argv[1] == 'generate':
         generate(Path(sys.argv[2]))
-    else:
-        raise SystemExit('Run build.py using ordinary Python')

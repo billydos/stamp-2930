@@ -1,8 +1,11 @@
 """Generate the side-by-side comparison from the six release files."""
 from pathlib import Path
+import json
+import sys
 import pymupdf as pdf
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(sys.argv[1])
+styles = json.loads((Path(__file__).resolve().parents[1]/'config/weights.json').read_text())['styles']
 doc = pdf.open()
 p = doc.new_page(width=800, height=838)
 ink = (.074,.137,.17)
@@ -26,19 +29,19 @@ for i,(folder,stem,title) in enumerate([
     ('Bezier','Stamp2930Bezier','Кривые Безье')]):
     x = 40 + i*386
     label(x,100,title,18,ink,True)
-    for j,style in enumerate(('Light','Regular','Bold')):
+    for j,style in enumerate(styles):
         font = f'F{i}{j}'
-        path = ROOT/folder/'fonts'/f'{stem}-{style}.ttf'
+        path = ROOT/'fonts'/folder/f'{stem}-{style}.ttf'
         p.insert_font(fontname=font,fontfile=str(path))
         face=pdf.Font(fontfile=str(path))
         y=131+j*228
-        label(x,y,style.upper() + '    /    ' + str((70,94,118)[j]),12,[(.13,.33,.51),teal,rust][j],True)
+        label(x,y,style.upper() + '    /    ' + str(styles[style]['stroke']),12,[(.13,.33,.51),teal,rust][j],True)
         for text,size,dy in [('BCD',147,121),('0123456789',44,175)]:
             assert face.text_length(text,fontsize=size)<328
             p.insert_text((x-3,y+dy),text,fontname=font,fontsize=size,color=ink)
 label(40,819,'Совпадают ширины символов и кернинг. Образцы слева и справа набраны одним кеглем.',12)
 doc.set_metadata({'title':'Stamp 2930  /  Отрезки и кривые Безье'})
 doc.subset_fonts()
-doc.save(str(ROOT/'Comparison.pdf'),garbage=4,deflate=True)
-with pdf.open(ROOT/'Comparison.pdf') as saved:
-    saved[0].get_pixmap(matrix=pdf.Matrix(1.5,1.5)).save(ROOT/'Comparison.png')
+doc.save(str(ROOT/'specimens'/'Comparison.pdf'),garbage=4,deflate=True,no_new_id=True)
+with pdf.open(ROOT/'specimens'/'Comparison.pdf') as saved:
+    saved[0].get_pixmap(matrix=pdf.Matrix(1.5,1.5)).save(ROOT/'specimens'/'Comparison.png')
