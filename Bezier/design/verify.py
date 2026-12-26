@@ -53,7 +53,7 @@ def deviation(font, ch, spec, radius):
 
 
 if __name__ == '__main__':
-    for style, r in [('Logic', 47), ('Memory', 59)]:
+    for style, r in [('Light', 35), ('Regular', 47), ('Bold', 59)]:
         font = TTFont(HERE.parent / 'fonts' / f'Stamp2930Bezier-{style}.ttf')
         errors = {ch: deviation(font, ch, spec, r) for ch, spec in read_paths().items()}
         print(style, len(errors), 'axes, maximum sampled radius error:',

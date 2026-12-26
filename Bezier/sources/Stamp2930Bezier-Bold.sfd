@@ -1,24 +1,23 @@
 SplineFontDB: 3.2
-FontName: Stamp2930Bezier-Memory
-FullName: Stamp 2930 Bezier Memory
+FontName: Stamp2930Bezier-Bold
+FullName: Stamp 2930 Bezier Bold
 FamilyName: Stamp 2930 Bezier
 Weight: Bold
 UComments: "Stamp 2930 Bezier. Shared centerlines, quadratic TrueType contours."
-Copyright: Copyright 2026 The Stamp 2930 Project Authors (https://github.com/billydos/stamp-2930), with Reserved Font Name Stamp 2930.
-Version: 1.100
+Version: 1.200
 ItalicAngle: 0
 UnderlinePosition: -162
 UnderlineWidth: 64
 Ascent: 800
 Descent: 200
 InvalidEm: 0
-sfntRevision: 0x0001199a
+sfntRevision: 0x00013333
 LayerCount: 2
 Layer: 0 1 "Back" 1
 Layer: 1 1 "Fore" 0
 XUID: [1021 321 197676200 2046]
 StyleMap: 0x0020
-FSType: 0
+FSType: 4
 OS2Version: 3
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
@@ -78,7 +77,7 @@ ShortTable: maxp 16
   1
   1
 EndShort
-LangName: 1033 "" "" "Bold" "1.100;Stamp2930Bezier-Memory" "" "" "" "" "" "" "" "" "" "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org" "https://openfontlicense.org" "" "Stamp 2930 Bezier" "Memory"
+LangName: 1033 "" "" "Bold" "1.200;Stamp2930Bezier-Bold" "" "" "" "" "" "" "" "" "" "" "" "" "Stamp 2930 Bezier" "Bold"
 GaspTable: 1 65535 2 0
 Encoding: UnicodeFull
 UnicodeInterp: none

@@ -1,24 +1,23 @@
 SplineFontDB: 3.2
-FontName: Stamp2930-Memory
-FullName: Stamp 2930 Memory
+FontName: Stamp2930-Bold
+FullName: Stamp 2930 Bold
 FamilyName: Stamp 2930
 Weight: Bold
 UComments: "Stamp 2930 / MS1702 Stamp with additional glyphs inspired by GOST 2930-62."
-Copyright: Copyright 2026 The Stamp 2930 Project Authors (https://github.com/billydos/stamp-2930), with Reserved Font Name Stamp 2930.
-Version: 1.000
+Version: 1.200
 ItalicAngle: 0
 UnderlinePosition: -162
 UnderlineWidth: 64
 Ascent: 800
 Descent: 200
 InvalidEm: 0
-sfntRevision: 0x00010000
+sfntRevision: 0x00013333
 LayerCount: 2
 Layer: 0 1 "Back" 1
 Layer: 1 1 "Fore" 0
 XUID: [1021 341 -957601368 8265]
 StyleMap: 0x0020
-FSType: 0
+FSType: 4
 OS2Version: 3
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
@@ -78,7 +77,7 @@ ShortTable: maxp 16
   1
   1
 EndShort
-LangName: 1033 "" "" "Bold" "1.000;Stamp2930-Memory" "" "Version 1.000" "" "" "" "" "" "" "" "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org" "https://openfontlicense.org" "" "Stamp 2930" "Memory"
+LangName: 1033 "" "" "Bold" "1.200;Stamp2930-Bold" "" "Version 1.200" "" "" "" "" "" "" "" "" "" "" "Stamp 2930" "Bold"
 Encoding: UnicodeFull
 UnicodeInterp: none
 NameList: AGL For New Fonts

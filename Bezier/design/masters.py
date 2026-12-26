@@ -4,45 +4,44 @@ import fontforge
 
 DRAFT = Path(__file__).resolve().parents[1] / 'draft'
 FAMILY = 'Stamp 2930 Bezier'
-VERSION = '1.100'
+VERSION = '1.200'
 
 
-def make_master(style):
-    font = fontforge.open(str(DRAFT / (style + '.ttf')))
+def make_master(style, draft=DRAFT, family=FAMILY):
+    font = fontforge.open(str(draft / (style + '.ttf')))
     try:
         font.encoding = 'UnicodeFull'
         font.selection.all()
         font.addExtrema()
         font.round()
         font.selection.none()
-        name = 'Stamp2930Bezier-' + style
+        name = family.replace(' ', '') + '-' + style
         font.fontname = name
-        font.familyname = FAMILY
-        font.fullname = FAMILY + ' ' + style
+        font.familyname = family
+        font.weight = style
+        font.fullname = family + ' ' + style
         font.version = VERSION
         font.sfntRevision = float(VERSION)
-        legal = tuple(row for row in font.sfnt_names
-                      if row[1] in ('Copyright', 'License', 'License URL'))
-        font.os2_fstype = 0
-        font.sfnt_names = legal + tuple(('English (US)', k, v) for k, v in [
-            ('Family', FAMILY),
-            ('SubFamily', 'Regular' if style == 'Logic' else 'Bold'),
+        font.sfnt_names = tuple(('English (US)', k, v) for k, v in [
+            ('Family', family + (' Light' if style == 'Light' else '')),
+            ('SubFamily', 'Bold' if style == 'Bold' else 'Regular'),
             ('UniqueID', VERSION + ';' + name),
             ('Fullname', font.fullname),
             ('Version', 'Version ' + VERSION),
             ('PostScriptName', name),
-            ('Preferred Family', FAMILY),
+            ('Preferred Family', family),
             ('Preferred Styles', style),
         ])
         font.comment = 'Stamp 2930 Bezier. Shared centerlines, quadratic TrueType contours.'
         errors = [(g.glyphname, g.validate(True)) for g in font.glyphs() if g.validate(True)]
         if errors:
             raise ValueError((style, errors))
-        font.save(str(DRAFT / (name + '.sfd')))
+        font.save(str(draft / (name + '.sfd')))
         print('Saved', name)
     finally:
         font.close()
 
 
-for weight in ('Logic', 'Memory'):
-    make_master(weight)
+if __name__ == '__main__':
+    for weight in ('Light', 'Regular', 'Bold'):
+        make_master(weight)

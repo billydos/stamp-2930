@@ -1,4 +1,4 @@
-"""Expand shared stroke axes into two TrueType drafts. Does not write to sources/."""
+"""Expand shared stroke axes into three TrueType drafts. Does not write to sources/."""
 from pathlib import Path
 from fontTools.svgLib.path import parse_path
 from fontTools.pens.ttGlyphPen import TTGlyphPen
@@ -103,5 +103,6 @@ def draw(style, radius):
 
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
-    draw('Logic', 47)
-    draw('Memory', 59)
+    draw('Light', 35)
+    draw('Regular', 47)
+    draw('Bold', 59)

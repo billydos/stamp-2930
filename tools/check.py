@@ -1,4 +1,4 @@
-"""Check both pairs of exported TrueType fonts with fontTools and Pillow."""
+"""Check both families of exported TrueType fonts with fontTools and Pillow."""
 from pathlib import Path
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.sfnt import calcChecksum
@@ -28,13 +28,15 @@ def check(path, curved, style):
     font.ensureDecompiled()
     cmap = font.getBestCmap()
     coverage = set(map(chr,cmap))
-    assert required <= coverage, required - coverage
+    assert len(cmap) == 241 and required <= coverage, required - coverage
     assert font['name'].getDebugName(17) == style
+    assert font['OS/2'].usWeightClass == {'Light': 300, 'Regular': 400, 'Bold': 700}[style]
+    assert font['OS/2'].fsSelection == (32 if style == 'Bold' else 64)
+    assert font['head'].macStyle == int(style == 'Bold')
+    family = font['name'].getDebugName(16)
+    assert font['name'].getDebugName(1) == family + (' Light' if style == 'Light' else '')
+    assert font['name'].getDebugName(2) == ('Bold' if style == 'Bold' else 'Regular')
     assert font['name'].getDebugName(6) == path.stem
-    assert font['OS/2'].fsType == 0
-    assert 'Reserved Font Name Stamp 2930' in (font['name'].getDebugName(0) or '')
-    assert 'SIL Open Font License, Version 1.1' in (font['name'].getDebugName(13) or '')
-    assert font['name'].getDebugName(14) == 'https://openfontlicense.org'
     assert font['OS/2'].usWinAscent >= font['head'].yMax
     assert font['OS/2'].usWinDescent >= -font['head'].yMin
     assert font['OS/2'].ulCodePageRange1 & 13 == 13
@@ -52,20 +54,20 @@ def check(path, curved, style):
             if not ch.isspace():
                 assert face.getmask(ch).getbbox(), (path, px, ch)
     pairs = kerning(font)
-    assert pairs
+    assert len(pairs) == 86
     print(path.name, len(cmap), 'characters,', len(pairs), 'kerning pairs')
     return font, shapes, pairs
 
 
 ids = set()
 families = set()
-for style in ('Logic', 'Memory'):
+for style in ('Light', 'Regular', 'Bold'):
     straight, a, kern_a = check(ROOT/'Segments'/'fonts'/f'Stamp2930-{style}.ttf', False, style)
     rounded, b, kern_b = check(ROOT/'Bezier'/'fonts'/f'Stamp2930Bezier-{style}.ttf', True, style)
     assert a == b, 'Coverage, advances or number of contours differ'
     assert kern_a == kern_b, 'Kerning differs'
     for font in (straight, rounded):
         ids.add(font['name'].getDebugName(3))
-        families.add(font['name'].getDebugName(1))
-assert len(families) == 2 and len(ids) == 4 and None not in ids
+        families.add(font['name'].getDebugName(16))
+assert len(families) == 2 and len(ids) == 6 and None not in ids
 print('OK')

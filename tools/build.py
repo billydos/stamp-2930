@@ -9,7 +9,7 @@ FAMILIES = {'Segments': 'Stamp2930', 'Bezier': 'Stamp2930Bezier'}
 def build(folder):
     target = ROOT / folder / 'fonts'
     target.mkdir(exist_ok=True)
-    for weight in ('Logic', 'Memory'):
+    for weight in ('Light', 'Regular', 'Bold'):
         stem = FAMILIES[folder] + '-' + weight
         source = ROOT / folder / 'sources' / (stem + '.sfd')
         font = fontforge.open(str(source))
@@ -19,7 +19,7 @@ def build(folder):
                 raise ValueError((stem, errors))
             if font.fontname != stem:
                 raise ValueError('Unexpected PostScript name: ' + font.fontname)
-            font.generate(str(target / (stem + '.ttf')), flags=('opentype', 'round'))
+            font.generate(str(target / (stem + '.ttf')), flags=('opentype', 'no-hints', 'round'))
             print('Built', stem)
         finally:
             font.close()
