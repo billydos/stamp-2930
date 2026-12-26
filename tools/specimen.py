@@ -1,0 +1,74 @@
+"""Two-page type specimen. Run with Python and PyMuPDF on Windows."""
+from pathlib import Path
+import argparse
+import pymupdf as pdf
+
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('family', choices=['Segments','Bezier'])
+args=parser.parse_args()
+ROOT = Path(__file__).resolve().parents[1] / args.family
+curve = args.family == 'Bezier'
+name = 'Stamp2930Bezier' if curve else 'Stamp2930'
+OUT = ROOT / (name + '.pdf')
+ink = (0.075,0.135,0.17)
+sub = (.29,.37,.40)
+grid = (.81,.84,.83)
+paper = (.978,.974,.95)
+doc=pdf.open()
+for index,style in enumerate(('Logic','Memory')):
+    p=doc.new_page(width=700,height=910)
+    accent=(0,.37,.35) if not index else (.69,.23,.09)
+    p.draw_rect(p.rect,color=None,fill=paper)
+    path=ROOT/'fonts'/f'{name}-{style}.ttf'
+    face=pdf.Font(fontfile=str(path))
+    p.insert_font(fontname='stamp',fontfile=str(path))
+    for label,file in [('ui','segoeui'),('bold','segoeuib')]:
+        p.insert_font(fontname=label,fontfile='C:/Windows/Fonts/'+file+'.ttf')
+    def stamp(x,y,text,size,limit=620,color=ink):
+        assert all(face.has_glyph(ord(c)) for c in text), text
+        size=min(size,limit/face.text_length(text,fontsize=1))
+        p.insert_text((x,y),text,fontname='stamp',fontsize=size,color=color)
+    def label(x,y,text,size=10,color=sub,bold=False):
+        p.insert_text((x,y),text,fontname='bold' if bold else 'ui',fontsize=size,color=color)
+    def rule(y):
+        p.draw_line((40,y),(660,y),color=grid,width=.72)
+    label(40,38,'ПРИБОРНЫЙ ШРИФТ     /     ПО МОТИВАМ ГОСТ 2930-62',10,accent,True)
+    label(567,38,f'ОБРАЗЕЦ    0{index+1} / 02',10,accent,True)
+    rule(52)
+    stamp(38,113,'Stamp 2930',62,352)
+    stamp(415,113,style,54,245,accent)
+    label(40,141,'Bezier    /    Квадратичные кривые Безье' if curve else 'MS1702 Stamp   /   NV2 Stamp',11)
+    label(416,141,('Штрих 94    •    Высота 734','Штрих 118    •    Высота 758')[index]+'    /    1000 ед.',10)
+    p.draw_rect((40,164,660,283),color=None,fill=ink)
+    stamp(58,217,'КР580ВМ80А',46,334,(1,1,1))
+    stamp(58,258,'К155ЛА3     09 86',29,296,(1,1,1))
+    p.draw_line((388,182),(388,265),color=sub,width=.9)
+    stamp(411,204,'ПИТАНИЕ   +5 В',24,228,(1,1,1))
+    stamp(411,233,'R1   4,7 кОм   ±5%',22,228,(1,1,1))
+    stamp(411,262,'С2   100 мкФ   25 В',22,228,(1,1,1))
+    label(40,313,'01     РУССКИЙ АЛФАВИТ',10,accent,True)
+    stamp(39,350,'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ',31)
+    stamp(39,386,'абвгдеёжзийклмнопрстуфхцчшщъыьэюя',31)
+    rule(406)
+    label(40,429,'02     ЛАТИНИЦА',10,accent,True)
+    stamp(39,466,'ABCDEFGHIJKLMNOPQRSTUVWXYZ',34)
+    stamp(39,503,'abcdefghijklmnopqrstuvwxyz',34)
+    rule(524)
+    label(40,547,'03     ГРЕЧЕСКИЙ АЛФАВИТ',10,accent,True)
+    stamp(39,584,'ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ',34)
+    stamp(39,621,'αβγδεζηθικλμνξοπρσςτυφχψω',34)
+    rule(642)
+    label(40,665,'04     ЦИФРЫ И ЗНАКИ',10,accent,True)
+    stamp(39,705,'0123456789   №  %  °  µ  Ω  +  −  ±  ×  ÷  =  ≠  ≈  ≤  ≥  √  ∞',30)
+    stamp(39,739,'! ? . , : ; … « » “ ” ( ) [ ] { } * # / '+chr(92)+' | & @ $ ← →',25)
+    rule(758)
+    label(40,782,'05     НАБОР В МАЛОМ РАЗМЕРЕ',10,accent,True)
+    stamp(40,811,'Ёмкость   •   Выходное напряжение   •   Частота   •   Мощность'.replace('•','·'),19)
+    stamp(40,838,'Предел измерений 0–12 В     Ток нагрузки 150 мА     Температура −25…+70 °C',15)
+    rule(861)
+    label(40,884,('STAMP 2930 BEZIER' if curve else 'STAMP 2930')+'    /    '+style.upper(),10,ink,True)
+    version = '1.100' if curve else '1.000'
+    label(451,884,'Цифровая реконструкция    •    Версия '+version,10)
+doc.set_metadata({'title':('Stamp 2930 Bezier' if curve else 'Stamp 2930')+' — Logic и Memory'})
+doc.subset_fonts()
+doc.save(str(OUT),garbage=4,deflate=True)
