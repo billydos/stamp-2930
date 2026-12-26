@@ -6,7 +6,9 @@ import pymupdf as pdf
 
 ROOT = Path(sys.argv[1])
 family, version = sys.argv[2:4]
-styles = json.loads((Path(__file__).resolve().parents[1]/'config/weights.json').read_text())['styles']
+config = Path(__file__).resolve().parents[1]/'config'
+styles = json.loads((config/'weights.json').read_text(encoding='utf8'))['styles']
+segments = json.loads((config/'segments.json').read_text(encoding='utf8'))
 curve = family == 'Bezier'
 name = 'Stamp2930Bezier' if curve else 'Stamp2930'
 OUT = ROOT / 'specimens' / (name + '.pdf')
@@ -37,7 +39,8 @@ for index,style in enumerate(styles):
     rule(52)
     stamp(38,113,'Stamp 2930',62,352)
     stamp(415,113,style,54,245,accent)
-    label(40,141,'Bezier    /    Квадратичные кривые Безье' if curve else 'Segments    /    Прямые отрезки',11)
+    label(40,141,'Bezier    /    Квадратичные кривые Безье' if curve else
+          f"Segments    /    Прямые отрезки    /    steps {segments['steps']}    /    cap_steps {segments['cap_steps']}",11)
     stroke = styles[style]['stroke']
     label(416,141,f'Штрих {stroke}    •    Высота {640+stroke}    /    1000 ед.',10)
     p.draw_rect((40,164,660,283),color=None,fill=ink)

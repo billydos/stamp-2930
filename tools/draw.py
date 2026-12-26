@@ -60,6 +60,9 @@ def draw(out, data, family, style, settings, options):
     stem = title.replace(' ', '') + '-' + style
     bold = style == 'Bold'
     font.setupNameTable({
+        0: data['legal']['Copyright'],
+        13: data['legal']['License'],
+        14: data['legal']['License URL'],
         'familyName': title + (' Light' if style == 'Light' else ''),
         'styleName': 'Bold' if bold else 'Regular',
         'typographicFamily': title, 'typographicSubfamily': style,
@@ -70,7 +73,7 @@ def draw(out, data, family, style, settings, options):
     font.font['head'].fontRevision = float(version)
     font.setupOS2(sTypoAscender=970, sTypoDescender=-240, sTypoLineGap=0,
                   usWinAscent=970, usWinDescent=240, usWeightClass=spec['weight'],
-                  fsSelection=32 if bold else 64, fsType=4, usBreakChar=32,
+                  fsSelection=32 if bold else 64, fsType=0, usBreakChar=32,
                   sxHeight=448+spec['stroke'], sCapHeight=640+spec['stroke'],
                   ulCodePageRange1=13, ulCodePageRange2=0, achVendID='NONE',
                   ySubscriptXSize=650, ySubscriptYSize=650, ySubscriptYOffset=140,

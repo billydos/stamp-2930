@@ -4,6 +4,7 @@ FullName: Stamp 2930 Skeleton
 FamilyName: Stamp 2930 Skeleton
 Weight: Regular
 UComments: "Centerlines for Stamp 2930. Build with tools/build.py. Open paths are intentional."
+Copyright: Copyright 2026 The Stamp 2930 Project Authors (https://github.com/billydos/stamp-2930), with Reserved Font Name Stamp 2930.
 Version: 1.300
 StrokeWidth: 94
 ItalicAngle: 0
@@ -17,6 +18,7 @@ Layer: 0 0 "Back" 1
 Layer: 1 0 "Fore" 0
 StrokedFont: 1
 XUID: [1021 676 1382804525 9020]
+FSType: 0
 OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
@@ -38,6 +40,7 @@ HheadDOffset: 1
 OS2Vendor: 'PfEd'
 Lookup: 258 0 0 "Stamp Kern" { "Pairs"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > ) ]
 DEI: 91125
+LangName: 1033 "" "" "" "" "" "" "" "" "" "" "" "" "" "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org" "https://openfontlicense.org"
 Encoding: UnicodeFull
 UnicodeInterp: none
 NameList: AGL For New Fonts

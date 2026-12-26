@@ -77,7 +77,10 @@ def export(source, output):
                 contour.draw(pen)
             if pen.commands:
                 paths[ch] = ' '.join(pen.commands)
+        legal = {key: value for lang, key, value in font.sfnt_names
+                 if lang == 'English (US)' and key in ('Copyright', 'License', 'License URL')}
         output.write_text(json.dumps(dict(
+            legal=legal,
             paths=paths, links=links, widths=widths, names=names, kern=kern,
             version=font.version)), encoding='utf8')
     finally:

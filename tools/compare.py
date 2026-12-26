@@ -5,7 +5,9 @@ import sys
 import pymupdf as pdf
 
 ROOT = Path(sys.argv[1])
-styles = json.loads((Path(__file__).resolve().parents[1]/'config/weights.json').read_text())['styles']
+config = Path(__file__).resolve().parents[1]/'config'
+styles = json.loads((config/'weights.json').read_text(encoding='utf8'))['styles']
+segments = json.loads((config/'segments.json').read_text(encoding='utf8'))
 doc = pdf.open()
 p = doc.new_page(width=800, height=838)
 ink = (.074,.137,.17)
@@ -29,6 +31,8 @@ for i,(folder,stem,title) in enumerate([
     ('Bezier','Stamp2930Bezier','Кривые Безье')]):
     x = 40 + i*386
     label(x,100,title,18,ink,True)
+    if folder == 'Segments':
+        label(x+92,99,f"steps {segments['steps']}    /    cap_steps {segments['cap_steps']}",12,teal)
     for j,style in enumerate(styles):
         font = f'F{i}{j}'
         path = ROOT/'fonts'/folder/f'{stem}-{style}.ttf'

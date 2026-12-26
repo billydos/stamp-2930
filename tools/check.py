@@ -37,7 +37,10 @@ def check(path, curved, style):
     assert font['name'].getDebugName(1) == family + (' Light' if style == 'Light' else '')
     assert font['name'].getDebugName(2) == ('Bold' if style == 'Bold' else 'Regular')
     assert font['name'].getDebugName(6) == path.stem
-    assert font['OS/2'].fsType == 4
+    assert font['OS/2'].fsType == 0
+    assert 'Reserved Font Name Stamp 2930' in (font['name'].getDebugName(0) or '')
+    assert 'SIL Open Font License, Version 1.1' in (font['name'].getDebugName(13) or '')
+    assert font['name'].getDebugName(14) == 'https://openfontlicense.org'
     assert font['OS/2'].usWinAscent >= font['head'].yMax
     assert font['OS/2'].usWinDescent >= -font['head'].yMin
     assert font['OS/2'].ulCodePageRange1 & 13 == 13
